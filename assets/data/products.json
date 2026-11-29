@@ -151,13 +151,13 @@
         {
           "id": "opzv-series-2v-cell",
           "name": "OPzV Series, 2V Cell",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/OPzV/Cover.png",
           "subcategory": "OPz Series"
         },
         {
           "id": "opzs-series-2v-cell",
           "name": "OPzS Series, 2V Cell",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/OPzS/Cover.png",
           "subcategory": "OPz Series"
         }
       ]
