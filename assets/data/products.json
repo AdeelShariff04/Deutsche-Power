@@ -25,19 +25,19 @@
         {
           "id": "elektra-series-1-1-tower-it",
           "name": "Elektra Series 1/1 Tower",
-          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Cover.png",
+          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/Cover.png",
           "subcategory": "IT Grade UPS"
         },
         {
           "id": "elektra-series-1-1-rt-it",
           "name": "Elektra Series 1/1 RT",
-          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Cover.png",
+          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/Cover.png",
           "subcategory": "IT Grade UPS"
         },
         {
           "id": "elektra-series-1-1-li-it",
           "name": "Elektra Series 1/1 LI",
-          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Cover.png",
+          "image": "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/Cover.png",
           "subcategory": "IT Grade UPS"
         },
         {
@@ -294,19 +294,19 @@
       "products": [
         {
           "id": "led-residential-tube-lights",
-          "name": "LED Residential Tube Lights",
+          "name": "Residential Tube Lights",
           "image": "assets/images/service/service-3.png",
           "subcategory": "LED Lights"
         },
         {
           "id": "led-down-lights",
-          "name": "LED Down Lights",
+          "name": "Down Lights",
           "image": "assets/images/service/service-3.png",
           "subcategory": "LED Lights"
         },
         {
           "id": "led-industrial-tube-lights",
-          "name": "LED Industrial Tube Lights",
+          "name": "Industrial Tube Lights",
           "image": "assets/images/service/service-3.png",
           "subcategory": "LED Lights"
         },
@@ -330,13 +330,13 @@
         },
         {
           "id": "led-outdoor-light",
-          "name": "LED Outdoor Light",
+          "name": "Outdoor Light",
           "image": "assets/images/service/service-3.png",
           "subcategory": "LED Lights"
         },
         {
           "id": "led-flood-lights",
-          "name": "LED Flood Lights",
+          "name": "Flood Lights",
           "image": "assets/images/service/service-3.png",
           "subcategory": "LED Lights"
         },

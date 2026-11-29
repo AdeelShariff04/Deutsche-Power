@@ -247,12 +247,12 @@
       "id": "elektra-series-1-1-tower-it",
       "name": "Elektra Series 1/1 Tower",
       "images": [
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/1.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/2.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/3.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/4.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/5.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/6.png"
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/1.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/2.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/3.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/4.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/5.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/Tower/6.png"
       ],
       "tabs": [
         [
@@ -327,12 +327,12 @@
       "id": "elektra-series-1-1-rt-it",
       "name": "Elektra Series 1/1 RT",
       "images": [
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/1.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/2.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/3.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/4.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/5.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/6.png"
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/1.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/2.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/3.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/4.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/5.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/RT/6.png"
       ],
       "tabs": [
         [
@@ -407,12 +407,12 @@
       "id": "elektra-series-1-1-li-it",
       "name": "Elektra Series 1/1 LI",
       "images": [
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/1.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/2.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/3.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/4.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/5.png",
-        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/6.png"
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/1.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/2.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/3.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/4.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/5.png",
+        "assets/images/products/UPS/Elektra-Series-1.1/IT-Grade/LI/6.png"
       ],
       "tabs": [
         [
@@ -557,7 +557,13 @@
         [
           "assets/images/products/UPS/Elektra-Series-3.1/IT-Grade/PortGuide-blueprint.png"
         ],
-        []
+        [
+          {
+            "file": "assets/product-documents/ES-IT-3.1.pdf",
+            "type": "Guide",
+            "name": "TECHNICAL SPECIFICATIONS"
+          }
+        ]
       ],
       "video": "assets/product-videos/IT-Grade-UPS.mp4"
     },
@@ -631,7 +637,13 @@
         [
           "assets/images/products/UPS/Elektra-Series-3.3/500KVA/PortGuide-blueprint.png"
         ],
-        []
+        [
+          {
+            "file": "assets/product-documents/ES-IT-3.3.pdf",
+            "type": "Guide",
+            "name": "TECHNICAL SPECIFICATIONS"
+          }
+        ]
       ],
       "video": "assets/product-videos/IT-Grade-UPS.mp4"
     },
@@ -787,7 +799,7 @@
         ],
         [
           {
-            "file": "assets/product-documents/ES-200KV-3.3.pdf",
+            "file": "assets/product-documents/ES-IT-SMFP.pdf",
             "type": "Guide",
             "name": "TECHNICAL SPECIFICATIONS"
           }
@@ -931,7 +943,13 @@
         ],
         [],
         [],
-        []
+        [
+          {
+            "file": "assets/product-documents/ES-Industrial-3.1.pdf",
+            "type": "Guide",
+            "name": "TECHNICAL SPECIFICATIONS"
+          }
+        ]
       ],
       "video": "assets/product-videos/XL-Sine.mp4"
     },
