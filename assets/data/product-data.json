@@ -1256,8 +1256,8 @@
       "video": ""
     },
     {
-      "id": "home-inverter-series",
-      "name": "Home Inverter Series",
+      "id": "sinewave-home-inverter",
+      "name": "Sinewave Home Inverter",
       "images": [
         "assets/images/products/Inverter/Home/1.png",
         "assets/images/products/Inverter/Home/2.png",
@@ -1317,7 +1317,13 @@
         ],
         [],
         [],
-        []
+        [
+          {
+            "file": "assets/product-documents/Home-Inverter.pdf",
+            "type": "Guide",
+            "name": "TECHNICAL SPECIFICATIONS"
+          }
+        ]
       ],
       "video": ""
     },

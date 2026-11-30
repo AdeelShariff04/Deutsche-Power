@@ -107,8 +107,8 @@
       "name": "Inverter",
       "products": [
         {
-          "id": "home-inverter-series",
-          "name": "Home Inverter Series",
+          "id": "sinewave-home-inverter",
+          "name": "Sinewave Home Inverter",
           "image": "assets/images/products/Inverter/Home/Cover.png",
           "subcategory": "Home Inverter Series"
         },
@@ -271,7 +271,7 @@
         {
           "id": "management-software",
           "name": "Management Software",
-          "image": "assets/images/service/service-1.png",
+          "image": "assets/images/products/SmartSolution/Management-Software/Cover.png",
           "subcategory": "Custom Software"
         },
         {
