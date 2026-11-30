@@ -321,7 +321,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-1-1-rt-it",
@@ -401,7 +401,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-1-1-li-it",
@@ -565,7 +565,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-3-3-it-500kva",
@@ -645,7 +645,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-one",
@@ -725,7 +725,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-SMFP-it",
@@ -805,7 +805,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/IT-Grade-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-1-1-industrial",
@@ -879,7 +879,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-3-1-industrial",
@@ -951,7 +951,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "elektra-lf-3-3-industrial",
@@ -1025,7 +1025,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "modular-fuhrer",
@@ -1177,7 +1177,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/Enclosure-Based-UPS.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-outdoor",
@@ -1253,7 +1253,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/Enclosure-Based-UPS.mp4"
+      "video": ""
     },
     {
       "id": "home-inverter-series",
@@ -1319,7 +1319,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "solo-sine-inverter",
@@ -1391,7 +1391,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "vrla-sla-fm-np-series",
@@ -1457,7 +1457,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "vrla-sla-fm-npl-series",
@@ -1523,7 +1523,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "vrla-sla-fm-npg-series",
@@ -1589,7 +1589,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "vrla-sla-ft-npg-series",
@@ -1655,7 +1655,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "opzv-series-2v-cell",
@@ -1721,7 +1721,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "opzs-series-2v-cell",
@@ -1787,7 +1787,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "lifepo4-hv-battery-96v-240v",
@@ -1838,7 +1838,7 @@
           },
           {
             "icon": "assets/icons/29.svg",
-            "name": "Broad Temperature Tolerance"
+            "name": "High Temperature Tolerance"
           },
           {
             "icon": "assets/icons/18.svg",
@@ -1912,7 +1912,7 @@
           },
           {
             "icon": "assets/icons/29.svg",
-            "name": "Broad Temperature Tolerance"
+            "name": "High Temperature Tolerance"
           },
           {
             "icon": "assets/icons/18.svg",
@@ -1986,7 +1986,7 @@
           },
           {
             "icon": "assets/icons/29.svg",
-            "name": "Broad Temperature Tolerance"
+            "name": "High Temperature Tolerance"
           },
           {
             "icon": "assets/icons/18.svg",
@@ -2371,7 +2371,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "modular-data-center",
@@ -2437,7 +2437,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "container-data-center",
@@ -2503,7 +2503,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "power-distribution-unit-it",
@@ -2569,7 +2569,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "server-rack",
@@ -2635,7 +2635,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "solo-nova-hybrid-inverter",
@@ -2650,51 +2650,51 @@
       ],
       "tabs": [
         [
-          "Solo Nova Hybrid Inverter is a Deutsche Power single-phase low voltage hybrid inverter developed for high-efficiency solar energy storage, outdoor reliability, and backup power applications.",
-          "3kW to 12kW power ratings, IP66 outdoor protection rating, high PV utilization supporting up to twice rated power, three-stage conversion, and scalable capacity up to 15 parallel units.",
-          "Standards and certifications referenced in the supplied source: IEC 62109-1 2010, IEC 62109-2 2011, EN/IEC 50549-10, VDE-4105, EC 60529, and RoHS compliance.",
-          "Project verification: Obtain model drawings, rated electrical and environmental limits, applicable codes and current declarations of conformity before specification or purchase."
+          "The Deutsche Power Solo Nova Hybrid Inverter consists of single-phase low-voltage hybrid solar inverters engineered by DP Electronics primarily for high-efficiency solar energy storage, outdoor reliability, and backup power applications.",
+          "Built with a wall-mounted IP66 outdoor enclosure, three-stage charge/discharge conversion, and soft-start protection, these inverters operate across -25°C to +60°C and support 48VDC lead-acid, gel, and lithium batteries as well as battery-free PV + grid hybrid operation.",
+          "The series spans 3 kW to 12 kW single-phase models with up to 97.6% max PV conversion efficiency, >99% MPPT efficiency, high PV input utilization up to twice rated power, and parallel scalability up to 15 units.",
+          "It includes valuable operational features such as a 4.3-inch multi-language color touchscreen display, time-of-use scheduling, RS485/CAN/DRM communication (with optional Wi-Fi/4G/GPRS), and comprehensive anti-islanding, surge, overload, and short-circuit protections."
         ],
         [
           {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
+            "icon": "assets/icons/44.svg",
+            "name": "High PV Utilization"
           },
           {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
+            "icon": "assets/icons/48.svg",
+            "name": "Reliable Outdoor Compatibility"
           },
           {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
+            "icon": "assets/icons/43.svg",
+            "name": "Parallel Capacity Expansion"
           },
           {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
+            "icon": "assets/icons/55.svg",
+            "name": "Three-Stage Conversion"
           },
           {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
+            "icon": "assets/icons/52.svg",
+            "name": "Soft Start Protection"
           },
           {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
+            "icon": "assets/icons/56.svg",
+            "name": "Touchscreen Control Display"
           },
           {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
+            "icon": "assets/icons/28.svg",
+            "name": "Time-Of-Use Scheduling"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Flexible System Integration"
           },
           {
             "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
+            "name": "Remote Network Monitoring"
           },
           {
             "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
+            "name": "Comprehensive Safety Protections"
           }
         ],
         [],
@@ -2707,7 +2707,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "led-residential-tube-lights",
@@ -2773,7 +2773,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "led-down-lights",
@@ -2839,7 +2839,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "led-industrial-tube-lights",
@@ -2905,7 +2905,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "anti-fogging-light",
@@ -2971,7 +2971,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "panel-light",
@@ -3037,7 +3037,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "grille-light",
@@ -3103,7 +3103,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "led-outdoor-light",
@@ -3169,7 +3169,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "led-flood-lights",
@@ -3235,7 +3235,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "environmental-sensor",
@@ -3301,7 +3301,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "management-software",
@@ -3373,7 +3373,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "snmp",
@@ -3445,7 +3445,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "modbus",
@@ -3511,7 +3511,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "power-distribution-unit-accessories",
@@ -3577,7 +3577,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "ats",
@@ -3643,7 +3643,7 @@
         [],
         []
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     },
     {
       "id": "outdoor-ups-cabinet",
@@ -3715,7 +3715,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": " "
     }
   ]
 }

@@ -61,7 +61,7 @@
         {
           "id": "elektra-series-SMFP-it",
           "name": "Elektra Series SMFP",
-          "image": "assets/images/products/UPS/Elektra-Series-3.3/200KVA/Cover (1).png",
+          "image": "assets/images/products/UPS/Elektra-Series-3.3/200KVA/Cover.png",
           "subcategory": "IT Grade UPS"
         },
         {
@@ -168,19 +168,19 @@
       "products": [
         {
           "id": "micro-data-center",
-          "name": "Dual-rack Micro Data Center",
+          "name": "Dual-rack Micro DC",
           "image": "assets/images/service/service-1.png",
           "subcategory": "Data Center Solutions"
         },
         {
           "id": "modular-data-center",
-          "name": "Modular Data Center",
+          "name": "Modular DC",
           "image": "assets/images/service/service-1.png",
           "subcategory": "Data Center Solutions"
         },
         {
           "id": "container-data-center",
-          "name": "Container Data Center",
+          "name": "Container DC",
           "image": "assets/images/service/service-1.png",
           "subcategory": "Data Center Solutions"
         },
@@ -205,7 +205,7 @@
         {
           "id": "solo-nova-hybrid-inverter",
           "name": "Solo Nova Hybrid Inverter",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/PV/Solo-Nova/Cover.png",
           "subcategory": "Hybrid Inverter"
         }
       ]
