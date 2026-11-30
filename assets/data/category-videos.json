@@ -18,8 +18,29 @@
       "categoryId": "ups",
       "subcategory": "IT Grade UPS",
       "title": "IT Grade UPS",
-      "description": "Explore our XL Series Line Interactive UPS range.",
-      "videoUrl": "assets/product-videos/Pure-Sine-Wave.mp4"
+      "description": "Explore IT Grade UPS range.",
+      "videoUrl": "assets/product-videos/IT-Grade-UPS.mp4"
+    },
+    {
+      "categoryId": "ups",
+      "subcategory": "Enclosure Based UPS",
+      "title": "Enclosure Based UPS",
+      "description": "Explore Enclosure Based UPS range.",
+      "videoUrl": "assets/product-videos/Enclosure-Based-UPS.mp4"
+    },
+    {
+      "categoryId": "lifepo4",
+      "subcategory": "Low Voltage",
+      "title": "Low Voltage LiFePO4",
+      "description": "Explore Low Voltage LiFePO4 range.",
+      "videoUrl": "assets/product-videos/LifePO4-LV.mp4"
+    },
+    {
+      "categoryId": "lifepo4",
+      "subcategory": "High Voltage",
+      "title": "High Voltage LiFePO4",
+      "description": "Explore High Voltage LiFePO4 range.",
+      "videoUrl": "assets/product-videos/LifePO4-HV.mp4"
     }
   ]
 }
