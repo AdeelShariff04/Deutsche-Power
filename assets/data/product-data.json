@@ -552,10 +552,10 @@
           }
         ],
         [
-          "assets/images/products/UPS/Elektra-Series-3.1/500KVA/TechSpec.png"
+          "assets/images/products/UPS/Elektra-Series-3.1/IT-Grade/TechSpec.png"
         ],
         [
-          "assets/images/products/UPS/Elektra-Series-3.1/IT-Grade/PortGuide-blueprint.png"
+          
         ],
         [
           {
@@ -941,8 +941,8 @@
             "name": "Scalable Communication Slots"
           }
         ],
-        [],
-        [],
+        ["assets/images/products/UPS/Elektra-Series-3.1/Industrial-Grade/TechSpec.png"],
+        ["assets/images/products/UPS/Elektra-Series-3.1/Industrial-Grade/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/ES-Industrial-3.1.pdf",
@@ -1807,12 +1807,12 @@
         "assets/images/products/LifePo4/lifepo4-highvolt/6.png"
       ],
       "tabs": [
-        [
-          "The Deutsche Power LiFePO4 HV Battery System 96V consists of high-voltage lithium iron phosphate battery solutions engineered by DP Electronics primarily for commercial and industrial energy storage applications.",
-          "Built with a 96VDC nominal voltage architecture, these systems deliver reliable high-voltage energy storage across multi-cluster configurations.",
-          "The series offers 50Ah and 100Ah capacity options, providing energy capacities from 4.8KWh up to 9.6KWh per cluster setup.",
-          "It includes valuable operational features such as UL, CE, ROHS, and UN38.3 compliance, Anderson/connector terminal compatibility, and essential overcurrent and local safety protections."
-        ],
+         [
+        "The Deutsche Power LiFePO4 HV Battery System 96V~240V consists of high-voltage lithium iron phosphate battery solutions engineered by DP Electronics primarily for commercial and industrial energy storage applications.",
+        "Built with 96VDC, 192VDC, and 240VDC nominal voltage configurations (and scalable N series up to 96~240*N), these systems deliver reliable high-voltage energy storage across multi-cluster rack setups.",
+        "The series spans 20Ah, 50Ah, and 100Ah capacity options, providing energy capacities from 4.8KWh up to 24KWh per cluster (and 4.8KWh~24KWh*N across N series).",
+        "It includes valuable operational features such as UL, CE, ROHS, and UN38.3 compliance, IP54 protection, LCD display, RS232/RS485/CAN communication, Anderson/connector terminals, and a 5000-cycle lifespan."
+      ],
         [
           {
             "icon": "assets/icons/1.svg",
@@ -1858,7 +1858,7 @@
         [
           "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-HV.pdf",
@@ -1882,85 +1882,11 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power LiFePO4 HV Battery System 192V~240V consists of modular high-voltage lithium iron phosphate battery systems engineered by DP Electronics primarily for advanced commercial energy storage and multi-cluster rack deployments.",
-          "Built with 192VDC and 240VDC nominal voltage support, these systems streamline scalable high-voltage rack integration across demanding installations.",
-          "The series spans 20Ah, 50Ah, and 100Ah capacity configurations, achieving energy storage levels up to 24KWh.",
-          "It includes valuable operational features such as UL, CE, ROHS, and UN38.3 compliance, structured cabling and grounding support, and robust safety protections."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "High Voltage Architecture"
-          },
-          {
-            "icon": "assets/icons/15.svg",
-            "name": "Extended Cycle Lifespan"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Adjustable Voltage Range"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Front Panel Display"
-          },
-          {
-            "icon": "assets/icons/23.svg",
-            "name": "Multi-Port Communication"
-          },
-          {
-            "icon": "assets/icons/48.svg",
-            "name": "Weatherproof Enclosure Rating"
-          },
-          {
-            "icon": "assets/icons/24.svg",
-            "name": "Rapid Power Terminals"
-          },
-          {
-            "icon": "assets/icons/29.svg",
-            "name": "High Temperature Tolerance"
-          },
-          {
-            "icon": "assets/icons/18.svg",
-            "name": "Long Service Durability"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Comprehensive Safety Protections"
-          }
-        ],
-        [
-          "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"
-        ],
-        [],
-        [
-          {
-            "file": "assets/product-documents/LiFePO4-HV.pdf",
-            "type": "Guide",
-            "name": "TECHNICAL SPECIFICATIONS"
-          }
-        ]
+        "The Deutsche Power LiFePO4 HV Battery System 384V~480V consists of high-voltage industrial lithium iron phosphate battery clusters engineered by DP Electronics primarily for heavy-duty commercial energy storage and microgrid architecture.",
+        "Built with 384VDC and 480VDC nominal voltage configurations (and scalable N series up to 384~480*N), these clusters deliver high-capacity energy storage for demanding industrial environments.",
+        "The series offers 20Ah, 50Ah, and 100Ah capacity choices, yielding energy capacities from 7.6KWh up to 48KWh (and 7.6KWh~100KWh*N across N series).",
+        "It includes valuable operational features such as UL, CE, ROHS, and UN38.3 compliance, IP54 protection, LCD display, RS485/CAN communication, Anderson/connector terminals, and a 5000-cycle lifespan."
       ],
-      "video": "assets/product-videos/LifePO4-HV.mp4"
-    },
-    {
-      "id": "lifepo4-hv-battery-500v-800v",
-      "name": "LiFePO4 HV Battery System 500V~800V",
-      "images": [
-        "assets/images/products/LifePo4/lifepo4-highvolt/1.png",
-        "assets/images/products/LifePo4/lifepo4-highvolt/2.png",
-        "assets/images/products/LifePo4/lifepo4-highvolt/3.png",
-        "assets/images/products/LifePo4/lifepo4-highvolt/4.png",
-        "assets/images/products/LifePo4/lifepo4-highvolt/8.png",
-        "assets/images/products/LifePo4/lifepo4-highvolt/6.png"
-      ],
-      "tabs": [
-        [
-          "The Deutsche Power LiFePO4 HV Battery System 384V~480V consists of high-voltage industrial lithium iron phosphate battery clusters engineered by DP Electronics primarily for heavy-duty commercial energy storage and microgrid architecture.",
-          "Built with 384VDC and 480VDC nominal voltage configurations, these clusters deliver high-capacity energy storage for demanding industrial environments.",
-          "The series offers 20Ah, 50Ah, and 100Ah capacity choices, yielding energy capacities from 7.6KWh up to 48KWh.",
-          "It includes valuable operational features such as UL, CE, ROHS, and UN38.3 compliance, dedicated terminal specifications, and overcurrent and regulatory safety safeguards."
-        ],
         [
           {
             "icon": "assets/icons/1.svg",
@@ -2006,7 +1932,81 @@
         [
           "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-384V.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
+        [
+          {
+            "file": "assets/product-documents/LiFePO4-HV.pdf",
+            "type": "Guide",
+            "name": "TECHNICAL SPECIFICATIONS"
+          }
+        ]
+      ],
+      "video": "assets/product-videos/LifePO4-HV.mp4"
+    },
+    {
+      "id": "lifepo4-hv-battery-500v-800v",
+      "name": "LiFePO4 HV Battery System 500V~800V",
+      "images": [
+        "assets/images/products/LifePo4/lifepo4-highvolt/1.png",
+        "assets/images/products/LifePo4/lifepo4-highvolt/2.png",
+        "assets/images/products/LifePo4/lifepo4-highvolt/3.png",
+        "assets/images/products/LifePo4/lifepo4-highvolt/4.png",
+        "assets/images/products/LifePo4/lifepo4-highvolt/8.png",
+        "assets/images/products/LifePo4/lifepo4-highvolt/6.png"
+      ],
+      "tabs": [
+         [
+        "The Deutsche Power LiFePO4 HV Battery System 500V~800V consists of ultra-high-voltage industrial lithium iron phosphate battery systems engineered by DP Electronics primarily for large-scale commercial and industrial energy storage applications.",
+        "Built with a 537.6V nominal voltage architecture and a 500~800V adjustable rated voltage range across 1 to 3 clusters (and scalable *N configurations), these systems support high-voltage power demands.",
+        "The series offers 100Ah, 200Ah, and 300Ah nominal capacities, yielding energy capacities of 53.76KWh, 107.52KWh, and 161.28KWh (and 53.76~161.28KWh*N across N configurations).",
+        "It includes valuable operational features such as CE, UL, ROHS, and UN38.3 compliance, IP54 protection, LCD display, RS485/CAN communication, ANDERSON/connector terminals, and a 5000-cycle lifespan."
+      ],
+        [
+          {
+            "icon": "assets/icons/1.svg",
+            "name": "High Voltage Architecture"
+          },
+          {
+            "icon": "assets/icons/15.svg",
+            "name": "Extended Cycle Lifespan"
+          },
+          {
+            "icon": "assets/icons/2.svg",
+            "name": "Adjustable Voltage Range"
+          },
+          {
+            "icon": "assets/icons/5.svg",
+            "name": "Front Panel Display"
+          },
+          {
+            "icon": "assets/icons/23.svg",
+            "name": "Multi-Port Communication"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Weatherproof Enclosure Rating"
+          },
+          {
+            "icon": "assets/icons/24.svg",
+            "name": "Rapid Power Terminals"
+          },
+          {
+            "icon": "assets/icons/29.svg",
+            "name": "High Temperature Tolerance"
+          },
+          {
+            "icon": "assets/icons/18.svg",
+            "name": "Long Service Durability"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [
+          "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-500V.png"
+        ],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-HV.pdf",
@@ -2080,7 +2080,7 @@
         [
           "assets/images/products/LifePo4/lifepo4-12V/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-LV.pdf",
@@ -2154,7 +2154,7 @@
         [
           "assets/images/products/LifePo4/lifepo4-24V/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-LV.pdf",
@@ -2228,7 +2228,7 @@
         [
           "assets/images/products/LifePo4/lifepo4-48V/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-LV.pdf",
@@ -2302,7 +2302,7 @@
         [
           "assets/images/products/LifePo4/lifepo4-51.2V/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/LifePo4/lifepo4-highvolt/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/LiFePO4-LV.pdf",
@@ -2647,12 +2647,12 @@
       "id": "solo-nova-hybrid-inverter",
       "name": "Solo Nova Hybrid Inverter",
       "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+        "assets/images/products/PV/Solo-Nova/1.png",
+        "assets/images/products/PV/Solo-Nova/2.png",
+        "assets/images/products/PV/Solo-Nova/3.png",
+        "assets/images/products/PV/Solo-Nova/4.png",
+        "assets/images/products/PV/Solo-Nova/5.png",
+        "assets/images/products/PV/Solo-Nova/6.png"
       ],
       "tabs": [
         [
