@@ -820,51 +820,51 @@
       ],
       "tabs": [
         [
-          "Elektra Series 1/1 is a Deutsche Power industrial online double-conversion UPS developed for industrial single-phase loads and mission-critical operations. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "1–20 kVA (1/1); industrial-grade power conditioning and control. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "No independently verifiable model-specific certification or regulatory standard is stated in the supplied source section. Do not represent a certification as confirmed without supporting documentation.",
-          "Installation guidance: Confirm input/output ratings, earthing, overcurrent protection, grid or generator compatibility and any required local approvals for the ordered model before installation."
+          "The Deutsche Power Elektra Series 1/1 consists of industrial-grade online double-conversion uninterruptible power supplies (UPS) engineered by DP Electronics primarily for industrial machinery, data centers, server rooms, telecommunications, and medical diagnostic equipment.",
+          "Built with DSP, MCU, and DDC digital vector control, high-precision SMD circuitry, static bypass, and output transformer isolation, these systems handle unbalanced loads and deliver 0ms transfer time with pure sine wave output.",
+          "The series spans 1 kVA to 20 kVA (1/1) models with 165–275VAC input voltage support, >0.97 input power factor with filter, up to 90% online efficiency (10–30 kVA), and parallel connectivity for up to 8 units.",
+          "It includes valuable operational features such as front-access maintenance, a Class-C lightning-proof system, advanced battery management with three-stage DC switching and remote EPO, and RS232, optional SNMP, and dry contact monitoring."
         ],
         [
           {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
+            "icon": "assets/icons/49.svg",
+            "name": "Online Double Conversion"
           },
           {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
+            "icon": "assets/icons/40.svg",
+            "name": "Digital Vector Control"
           },
           {
-            "icon": "assets/icons/3.svg",
-            "name": "1–20 kVA (1/1)"
+            "icon": "assets/icons/25.svg",
+            "name": "Parallel Redundancy"
           },
           {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
+            "icon": "assets/icons/27.svg",
+            "name": "Front Access Maintenance"
           },
           {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
+            "icon": "assets/icons/35.svg",
+            "name": "Lightning Surge Protection"
           },
           {
             "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
+            "name": "Intelligent Battery Management"
+          },
+          {
+            "icon": "assets/icons/1.svg",
+            "name": "Output Isolation Transformer"
+          },
+          {
+            "icon": "assets/icons/20.svg",
+            "name": "High Precision SMD"
           },
           {
             "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
+            "name": "Remote Network Monitoring"
           },
           {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
+            "icon": "assets/icons/38.svg",
+            "name": "Emergency Stop Protection"
           }
         ],
         [
@@ -894,51 +894,51 @@
       ],
       "tabs": [
         [
-          "Elektra Series 3/1 is a Deutsche Power industrial online double-conversion UPS developed for industrial systems with three-phase input and single-phase output. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "10–40 kVA (3/1); continuous online power protection. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "Applicable standards: EN60950-1, EN62040-1, EN62040-2, IEC61000-4-2, IEC61000-4-4, IEC61000-4-5, IEC61000-4-6, IEC61000-4-8.",
-          "Installation guidance: Confirm input/output ratings, earthing, overcurrent protection, grid or generator compatibility and any required local approvals for the ordered model before installation."
+          "The Deutsche Power Elektra Series 3/1 consists of industrial-grade online double-conversion uninterruptible power supplies (UPS) engineered by DP Electronics primarily for three-phase-input, single-phase-output IT systems, telecommunications, medical labs, railway control, and industrial equipment.",
+          "Built with DSP digital control, static bypass switching, and a built-in isolation transformer, these systems deliver pure sine wave output, 0ms transfer time between line and battery modes, and strong anti-interference protection.",
+          "The series spans 10 kVA to 40 kVA (3/1) models with broad input voltage and frequency tolerance, generator compatibility, >0.97 input power factor with filter, and N+X parallel redundancy for up to 3 units.",
+          "It includes valuable operational features such as a multi-language LCD interface, intelligent battery management, smart communication slots (RS232, optional SNMP, AS400, RS485, and dry contacts), and comprehensive overload and fault protections."
         ],
         [
           {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
+            "icon": "assets/icons/49.svg",
+            "name": "Online Double Conversion"
+          },
+          {
+            "icon": "assets/icons/20.svg",
+            "name": "Digital Signal Processor Control"
+          },
+          {
+            "icon": "assets/icons/25.svg",
+            "name": "Parallel Redundancy"
+          },
+          {
+            "icon": "assets/icons/17.svg",
+            "name": "Generator Compatibility"
           },
           {
             "icon": "assets/icons/2.svg",
-            "name": "Product family"
+            "name": "Wide Voltage Window"
           },
           {
-            "icon": "assets/icons/3.svg",
-            "name": "10–40 kVA (3/1)"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "continuous online power protection"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Compatible With Generators"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Wide Input Voltage & Frequency Range"
+            "icon": "assets/icons/1.svg",
+            "name": "Output Isolation Transformer"
           },
           {
             "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
+            "name": "Intelligent Battery Management"
+          },
+          {
+            "icon": "assets/icons/5.svg",
+            "name": "Front Panel Display"
           },
           {
             "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
+            "name": "Remote Network Monitoring"
           },
           {
-            "icon": "assets/icons/9.svg",
-            "name": "Network Management Design"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
+            "icon": "assets/icons/23.svg",
+            "name": "Scalable Communication Slots"
           }
         ],
         [],
@@ -966,51 +966,51 @@
       ],
       "tabs": [
         [
-          "Elektra LF 3/3 is a Deutsche Power industrial low-frequency online double-conversion UPS developed for large industrial facilities and critical three-phase loads. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "10 kVA–3.2 MVA (3/3); robust industrial power protection. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "Applicable standards: EN50091-2, EN61000-2-2, EN61000-4, EN61000-4-3, EN61000-4-5, EN62040-1-1.",
-          "Installation guidance: Confirm input/output ratings, earthing, overcurrent protection, grid or generator compatibility and any required local approvals for the ordered model before installation."
+          "The Deutsche Power Elektra LF 3/3 consists of industrial low-frequency online double-conversion uninterruptible power supplies (UPS) engineered by DP Electronics primarily for large industrial facilities, data centers, telecommunications, medical diagnostic equipment, and mission-critical three-phase loads.",
+          "Built with DSP, MCU, and DDC digital vector control, IGBT inverter technology, high-precision SMD electronics, and a galvanic isolation transformer, these systems deliver 100% pure sine wave output and full isolation from mains disturbances.",
+          "The series spans 10 kVA to 3.2 MVA (3/3) models with configurable 0.8/0.9/1 output power factors, generator mode support, LiFePO4 and VRLA battery compatibility, and N+X parallel redundancy for up to 8 units.",
+          "It includes valuable operational features such as a touchscreen LCD display, front-access maintenance, Class-C lightning protection, three-stage DC battery switching with remote EPO, and RS232, RS485, SNMP, and dry contact monitoring."
         ],
         [
           {
+            "icon": "assets/icons/49.svg",
+            "name": "Online Double Conversion"
+          },
+          {
+            "icon": "assets/icons/40.svg",
+            "name": "Digital Vector Control"
+          },
+          {
+            "icon": "assets/icons/25.svg",
+            "name": "Parallel Redundancy"
+          },
+          {
             "icon": "assets/icons/1.svg",
-            "name": "Application"
+            "name": "Galvanic Isolation Transformer"
           },
           {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
+            "icon": "assets/icons/56.svg",
+            "name": "Touchscreen Control Display"
           },
           {
-            "icon": "assets/icons/3.svg",
-            "name": "10 kVA–3.2 MVA (3/3)"
+            "icon": "assets/icons/27.svg",
+            "name": "Front Access Maintenance"
           },
           {
-            "icon": "assets/icons/4.svg",
-            "name": "robust industrial power protection"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
+            "icon": "assets/icons/35.svg",
+            "name": "Lightning Surge Protection"
           },
           {
             "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
+            "name": "Intelligent Battery Management"
+          },
+          {
+            "icon": "assets/icons/17.svg",
+            "name": "Generator Compatibility"
           },
           {
             "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
+            "name": "Remote Network Monitoring"
           }
         ],
         [
@@ -1040,51 +1040,51 @@
       ],
       "tabs": [
         [
-          "Moduler Fuhrer is a Deutsche Power modular online UPS platform developed for expandable critical-power rooms and enterprise installations. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "10–520 kVA (3/3); modular architecture for capacity expansion and serviceability. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "Applicable standards: EN50091-2, EN61000-2-2, EN61000-4, EN61000-4-3, EN61000-4-5, EN62040-1-1.",
-          "Installation guidance: Confirm input/output ratings, earthing, overcurrent protection, grid or generator compatibility and any required local approvals for the ordered model before installation."
+          "The Deutsche Power ESHS Series Modular Fuhrer consists of high-frequency modular online double-conversion uninterruptible power supplies (UPS) engineered by DP Electronics primarily for mission-critical data centers, enterprise IT rooms, and industrial equipment.",
+          "Built with hot-swappable power, bypass, and monitoring modules in a parallel-redundant architecture, these systems simplify capacity scaling and rapid maintenance without interrupting critical loads.",
+          "The series spans 10 kVA to 520 kVA (1/1, 3/1, and 3/3 configurations) with up to 96% efficiency in AC mode (up to 99% in ECO/HECO mode), broad input voltage and generator compatibility, and support for VRLA and LiFePO4 battery banks.",
+          "It includes valuable operational features such as color touchscreen monitoring, LBS synchronization, intelligent two-stage battery charging, and comprehensive protections against overloads, overheating, short circuits, and back-feed."
         ],
         [
           {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
+            "icon": "assets/icons/41.svg",
+            "name": "Modular Redundant Design"
           },
           {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
+            "icon": "assets/icons/19.svg",
+            "name": "Hot-Swappable Modules"
           },
           {
-            "icon": "assets/icons/3.svg",
-            "name": "10–520 kVA (3/3)"
+            "icon": "assets/icons/32.svg",
+            "name": "Scalable Capacity Expansion"
           },
           {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
+            "icon": "assets/icons/35.svg",
+            "name": "High Energy Efficiency"
           },
           {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
+            "icon": "assets/icons/25.svg",
+            "name": "Parallel Redundancy"
           },
           {
             "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
+            "name": "Intelligent Battery Charging"
           },
           {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
+            "icon": "assets/icons/30.svg",
+            "name": "VRLA LiFePO4 Support"
           },
           {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
+            "icon": "assets/icons/56.svg",
+            "name": "Touchscreen Control Display"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Broad Input Compatibility"
           },
           {
             "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
+            "name": "Comprehensive Safety Protections"
           }
         ],
         [
@@ -1101,7 +1101,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/XL-Sine.mp4"
+      "video": ""
     },
     {
       "id": "elentra-sc-series",
@@ -1849,7 +1849,9 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"
+        ],
         [],
         [
           {
@@ -1921,7 +1923,9 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-96V.png"
+        ],
         [],
         [
           {
@@ -1993,7 +1997,9 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-384V.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-highvolt/TechSpec-384V.png"
+        ],
         [],
         [
           {
@@ -2065,7 +2071,9 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-12V/TechSpec.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-12V/TechSpec.png"
+        ],
         [],
         [
           {
@@ -2137,7 +2145,9 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-24V/TechSpec.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-24V/TechSpec.png"
+        ],
         [],
         [
           {
@@ -2209,7 +2219,9 @@
             "name": "Solar Telecom Backup"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-48V/TechSpec.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-48V/TechSpec.png"
+        ],
         [],
         [
           {
@@ -2281,7 +2293,9 @@
             "name": "Solar Telecom Backup"
           }
         ],
-        ["assets/images/products/LifePo4/lifepo4-51.2V/TechSpec.png"],
+        [
+          "assets/images/products/LifePo4/lifepo4-51.2V/TechSpec.png"
+        ],
         [],
         [
           {
