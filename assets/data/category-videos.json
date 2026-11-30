@@ -1,0 +1,25 @@
+{
+  "videos": [
+    {
+      "categoryId": "ups",
+      "subcategory": "Line Interactive - Stimulated Sine Wave",
+      "title": "Line Interactive UPS (Simulated Sine Wave)",
+      "description": "Explore Line Interactive UPS range.",
+      "videoUrl": "assets/product-videos/Simulated-Sine-Wave.mp4"
+    },
+    {
+      "categoryId": "ups",
+      "subcategory": "Line Interactive - Sine Wave",
+      "title": "Line Interactive UPS (Pure Sine Wave)",
+      "description": "Explore Line Interactive UPS range.",
+      "videoUrl": "assets/product-videos/Pure-Sine-Wave.mp4"
+    },
+    {
+      "categoryId": "ups",
+      "subcategory": "IT Grade UPS",
+      "title": "IT Grade UPS",
+      "description": "Explore our XL Series Line Interactive UPS range.",
+      "videoUrl": "assets/product-videos/Pure-Sine-Wave.mp4"
+    }
+  ]
+}
