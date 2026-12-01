@@ -18,30 +18,64 @@
             height: 40px;
             align-items: center;
             justify-content: center;
-            border: 2px solid rgba(255,255,255,.9);
+            border: 2px solid rgba(255,255,255,.95);
             border-radius: 9999px;
-            color: #003b75;
-            background: #fff;
+            color: #fff;
+            background: linear-gradient(145deg, #ffad32 0%, #f36b18 100%);
             cursor: pointer;
             transform: translateY(-50%);
-            animation: category-video-pulse 1.8s ease-out infinite;
+            box-shadow: 0 3px 12px rgba(151, 65, 0, .35);
+            animation: category-video-pulse 1.6s ease-out infinite;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+        .category-video-trigger::before {
+            position: absolute;
+            right: -7px;
+            bottom: calc(100% + 9px);
+            padding: 5px 9px;
+            border-radius: 9999px;
+            color: #fff;
+            background: #f36b18;
+            box-shadow: 0 3px 10px rgba(151, 65, 0, .25);
+            content: "TAP TO WATCH";
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .07em;
+            line-height: 1;
+            white-space: nowrap;
+            animation: category-video-cue 1.6s ease-in-out infinite;
+        }
+        .category-video-trigger::after {
+            position: absolute;
+            right: 7px;
+            bottom: calc(100% + 4px);
+            width: 9px;
+            height: 9px;
+            background: #f36b18;
+            content: "";
+            transform: rotate(45deg);
         }
         .category-video-trigger:hover,
         .category-video-trigger:focus-visible {
             color: #fff;
-            background: #003b75;
+            background: linear-gradient(145deg, #ffbd52 0%, #e95b0c 100%);
+            box-shadow: 0 5px 18px rgba(151, 65, 0, .5);
             outline: 2px solid #fff;
             outline-offset: 3px;
+            transform: translateY(-50%) scale(1.1);
         }
         .category-video-trigger svg {
-            width: 17px;
-            height: 17px;
-            margin-left: 2px;
+            width: 20px;
+            height: 20px;
         }
         @keyframes category-video-pulse {
-            0% { box-shadow: 0 0 0 0 rgba(0,59,117,.45), 0 0 0 0 rgba(82,193,239,.35); }
-            70% { box-shadow: 0 0 0 11px rgba(0,59,117,0), 0 0 0 19px rgba(82,193,239,0); }
-            100% { box-shadow: 0 0 0 0 rgba(0,59,117,0), 0 0 0 0 rgba(82,193,239,0); }
+            0% { box-shadow: 0 3px 12px rgba(151,65,0,.35), 0 0 0 0 rgba(255,132,34,.55); }
+            70% { box-shadow: 0 3px 12px rgba(151,65,0,.25), 0 0 0 15px rgba(255,132,34,0); }
+            100% { box-shadow: 0 3px 12px rgba(151,65,0,.2), 0 0 0 0 rgba(255,132,34,0); }
+        }
+        @keyframes category-video-cue {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .78; }
         }
         .category-video-overlay {
             position: fixed;
@@ -319,7 +353,7 @@
         button.type = "button";
         button.setAttribute("aria-label", `Watch ${subcategory} product video`);
         button.title = "Watch Product Video";
-        button.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>';
+        button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"></rect><path d="m9 9 4 3-4 3z" fill="currentColor" stroke="none"></path><path d="m15 10 6-3v10l-6-3"></path></svg>';
         button.addEventListener("click", () => {
             const entry = findVideoEntry(currentCategoryId(), subcategory);
             openDialog(subcategory, button, entry);

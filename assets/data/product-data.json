@@ -3,7 +3,7 @@
     "Overview",
     "Key Features",
     "Technical Specifications",
-    "Communication & Ports",
+    "Rear Panel Guide",
     "Documentation"
   ],
   "products": [
@@ -81,7 +81,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/Simulated-Sine-Wave.mp4"
+      "video": ""
     },
     {
       "id": "xl-sine-series",
@@ -161,7 +161,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/Pure-Sine-Wave.mp4"
+      "video": ""
     },
     {
       "id": "elentra-series-lifepo4",
@@ -241,7 +241,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/Pure-Sine-Wave.mp4"
+      "video": ""
     },
     {
       "id": "elektra-series-1-1-tower-it",
@@ -1868,7 +1868,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-HV.mp4"
+      "video": ""
     },
     {
       "id": "lifepo4-hv-battery-384v-480v",
@@ -1942,7 +1942,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-HV.mp4"
+      "video": ""
     },
     {
       "id": "lifepo4-hv-battery-500v-800v",
@@ -2016,7 +2016,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-HV.mp4"
+      "video": ""
     },
     {
       "id": "lifepo4-lv-battery-12v",
@@ -2164,7 +2164,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-LV.mp4"
+      "video": ""
     },
     {
       "id": "lifepo4-lv-battery-48v",
@@ -2238,7 +2238,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-LV.mp4"
+      "video": ""
     },
     {
       "id": "lifepo4-lv-battery-51-2v-rack",
@@ -2312,7 +2312,7 @@
           }
         ]
       ],
-      "video": "assets/product-videos/LifePO4-LV.mp4"
+      "video": ""
     },
     {
       "id": "micro-data-center",
@@ -2444,7 +2444,7 @@
         [],
         []
       ],
-      "video": " "
+      "video": ""
     },
     {
       "id": "container-data-center",
