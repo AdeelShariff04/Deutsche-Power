@@ -2703,8 +2703,8 @@
             "name": "Comprehensive Safety Protections"
           }
         ],
-        [],
-        [],
+        ["assets/images/products/PV/Solo-Nova/TechSpec.png"],
+        ["assets/images/products/PV/Solo-Nova/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/Solo-Nova-Inverter.pdf",
@@ -2775,7 +2775,7 @@
             "name": "Feature 10"
           }
         ],
-        [],
+        ["a"],
         [],
         []
       ],
