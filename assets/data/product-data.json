@@ -870,7 +870,8 @@
         [
           "assets/images/products/UPS/Elektra-Series-1.1/Industrial-Grade/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/UPS/Elektra-Series-1.1/Industrial-Grade/PortGuide-blueprint.png"
+        ],
         [
           {
             "file": "assets/product-documents/ES-Industrial-1.1.pdf",
@@ -1016,7 +1017,7 @@
         [
           "assets/images/products/UPS/Elektra-Series-3.3/LF/TechSpec.png"
         ],
-        [],
+        ["assets/images/products/UPS/Elektra-Series-3.3/LF/PortGuide-blueprint.png"],
         [
           {
             "file": "assets/product-documents/ES-LF-3.3.pdf",
