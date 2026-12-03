@@ -149,6 +149,36 @@
           "subcategory": "VRLA/SLA Batteries"
         },
         {
+          "id": "gm-series-deep-cycle",
+          "name": "GM Series",
+          "image": "assets/images/service/service-3.png",
+          "subcategory": "VRLA/SLA Batteries"
+        },
+        {
+          "id": "gmg-series-gel-battery",
+          "name": "GMG Series",
+          "image": "assets/images/service/service-3.png",
+          "subcategory": "VRLA/SLA Batteries"
+        },
+        {
+          "id": "gfmh-series-high-temp-vrla",
+          "name": "GFMH Series",
+          "image": "assets/images/service/service-3.png",
+          "subcategory": "VRLA/SLA Batteries"
+        },
+        {
+          "id": "npf-series-deep-cycle",
+          "name": "NPF Series",
+          "image": "assets/images/service/service-3.png",
+          "subcategory": "VRLA/SLA Batteries"
+        },
+        {
+          "id": "npfg-series-gel-battery",
+          "name": "NPFG Series",
+          "image": "assets/images/service/service-3.png",
+          "subcategory": "VRLA/SLA Batteries"
+        },
+        {
           "id": "opzv-series-2v-cell",
           "name": "OPzV Series, 2V Cell",
           "image": "assets/images/products/Storage/OPzV/Cover.png",
