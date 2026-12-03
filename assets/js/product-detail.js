@@ -349,11 +349,11 @@ fetch("assets/data/product-data.json")
             !Array.isArray(product.tabs) || product.tabs.length !== 5 ||
             !Array.isArray(product.tabs[0]) || product.tabs[0].length < 2 ||
             product.tabs[0].some((paragraph) => typeof paragraph !== "string") ||
-            keyFeatures.length < 10 || !keyFeatures.every(isKeyFeature) ||
+            keyFeatures.length < 1 || !keyFeatures.every(isKeyFeature) ||
             !Array.isArray(product.tabs[4]) ||
             product.tabs[4].some((documentInfo) => !documentInfo ||
                 typeof documentInfo !== "object" || typeof documentInfo.file !== "string" || !documentInfo.file)) {
-            throw new Error(`Product "${productId}" must include a name, at least one image, ten key features with icons and names, and content for all five tabs.`);
+            throw new Error(`Product "${productId}" must include a name, at least one image, one or more key features with icons and names, and content for all five tabs.`);
         }
 
         renderProduct(product, data.tabNames);

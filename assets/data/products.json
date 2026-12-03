@@ -127,55 +127,55 @@
         {
           "id": "vrla-sla-fm-np-series",
           "name": "VRLA/SLA FM-NP Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/FM-NP/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npl-series",
           "name": "VRLA/SLA FM-NPL Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/FM-NPL/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npg-series",
           "name": "VRLA/SLA FM-NPG Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/FM-NPG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-ft-npg-series",
           "name": "VRLA/SLA FT-NPG Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/FT-NPG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "gm-series-deep-cycle",
           "name": "GM Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/GM/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "gmg-series-gel-battery",
           "name": "GMG Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/GMG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "gfmh-series-high-temp-vrla",
           "name": "GFMH Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/GFMH/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "npf-series-deep-cycle",
           "name": "NPF Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/NPF/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "npfg-series-gel-battery",
           "name": "NPFG Series",
-          "image": "assets/images/service/service-3.png",
+          "image": "assets/images/products/Storage/VRLA-SLA/NPFG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
