@@ -2927,12 +2927,12 @@
       "id": "solo-nova-hybrid-inverter",
       "name": "Solo Nova Hybrid Inverter",
       "images": [
-        "assets/images/products/PV/Solo-Nova/1.png",
-        "assets/images/products/PV/Solo-Nova/2.png",
-        "assets/images/products/PV/Solo-Nova/3.png",
-        "assets/images/products/PV/Solo-Nova/4.png",
-        "assets/images/products/PV/Solo-Nova/5.png",
-        "assets/images/products/PV/Solo-Nova/6.png"
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/1.png",
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/2.png",
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/3.png",
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/4.png",
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/5.png",
+        "assets/images/products/PV/Hybrid Inverter/Solo-Nova/6.png"
       ],
       "tabs": [
         [
@@ -2984,10 +2984,10 @@
           }
         ],
         [
-          "assets/images/products/PV/Solo-Nova/TechSpec.png"
+          "assets/images/products/PV/Hybrid Inverter/Solo-Nova/TechSpec.png"
         ],
         [
-          "assets/images/products/PV/Solo-Nova/PortGuide-blueprint.png"
+          "assets/images/products/PV/Hybrid Inverter/Solo-Nova/PortGuide-blueprint.png"
         ],
         [
           {
@@ -3003,12 +3003,12 @@
       "id": "hs3085eh48l-hs3150eh48l",
       "name": "HS3085EH48L~HS3150EH48L",
       "images": [
-        "assets/images/products/PV/HS3085EH48L/1.png",
-        "assets/images/products/PV/HS3085EH48L/2.png",
-        "assets/images/products/PV/HS3085EH48L/3.png",
-        "assets/images/products/PV/HS3085EH48L/4.png",
-        "assets/images/products/PV/HS3085EH48L/5.png",
-        "assets/images/products/PV/HS3085EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3085EH48L~HS3150EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3069,12 +3069,12 @@
       "id": "hs2085uh48l",
       "name": "HS2085UH48L",
       "images": [
-        "assets/images/products/PV/HS2085UH48L/1.png",
-        "assets/images/products/PV/HS2085UH48L/2.png",
-        "assets/images/products/PV/HS2085UH48L/3.png",
-        "assets/images/products/PV/HS2085UH48L/4.png",
-        "assets/images/products/PV/HS2085UH48L/5.png",
-        "assets/images/products/PV/HS2085UH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS2085UH48L/6.png"
       ],
       "tabs": [
         [
@@ -3135,12 +3135,12 @@
       "id": "hs1120eh48l",
       "name": "HS1120EH48L",
       "images": [
-        "assets/images/products/PV/HS1120EH48L/1.png",
-        "assets/images/products/PV/HS1120EH48L/2.png",
-        "assets/images/products/PV/HS1120EH48L/3.png",
-        "assets/images/products/PV/HS1120EH48L/4.png",
-        "assets/images/products/PV/HS1120EH48L/5.png",
-        "assets/images/products/PV/HS1120EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1120EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3201,12 +3201,12 @@
       "id": "hs1085eh48l",
       "name": "HS1085EH48L",
       "images": [
-        "assets/images/products/PV/HS1085EH48L/1.png",
-        "assets/images/products/PV/HS1085EH48L/2.png",
-        "assets/images/products/PV/HS1085EH48L/3.png",
-        "assets/images/products/PV/HS1085EH48L/4.png",
-        "assets/images/products/PV/HS1085EH48L/5.png",
-        "assets/images/products/PV/HS1085EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1085EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3267,12 +3267,12 @@
       "id": "hc1105eh48l",
       "name": "HC1105EH48L",
       "images": [
-        "assets/images/products/PV/HC1105EH48L/1.png",
-        "assets/images/products/PV/HC1105EH48L/2.png",
-        "assets/images/products/PV/HC1105EH48L/3.png",
-        "assets/images/products/PV/HC1105EH48L/4.png",
-        "assets/images/products/PV/HC1105EH48L/5.png",
-        "assets/images/products/PV/HC1105EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1105EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3333,12 +3333,12 @@
       "id": "hc1040eh48l",
       "name": "HC1040EH48L",
       "images": [
-        "assets/images/products/PV/HC1040EH48L/1.png",
-        "assets/images/products/PV/HC1040EH48L/2.png",
-        "assets/images/products/PV/HC1040EH48L/3.png",
-        "assets/images/products/PV/HC1040EH48L/4.png",
-        "assets/images/products/PV/HC1040EH48L/5.png",
-        "assets/images/products/PV/HC1040EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HC1040EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3399,12 +3399,12 @@
       "id": "hb2080uh048-hb2120uh048",
       "name": "HB2080UH048~HB2120UH048",
       "images": [
-        "assets/images/products/PV/HB2080UH048/1.png",
-        "assets/images/products/PV/HB2080UH048/2.png",
-        "assets/images/products/PV/HB2080UH048/3.png",
-        "assets/images/products/PV/HB2080UH048/4.png",
-        "assets/images/products/PV/HB2080UH048/5.png",
-        "assets/images/products/PV/HB2080UH048/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB2120UH048/6.png"
       ],
       "tabs": [
         [
@@ -3465,12 +3465,12 @@
       "id": "hs3150eh48l",
       "name": "HS3150EH48L",
       "images": [
-        "assets/images/products/PV/HS3150EH48L/1.png",
-        "assets/images/products/PV/HS3150EH48L/2.png",
-        "assets/images/products/PV/HS3150EH48L/3.png",
-        "assets/images/products/PV/HS3150EH48L/4.png",
-        "assets/images/products/PV/HS3150EH48L/5.png",
-        "assets/images/products/PV/HS3150EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS3150EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3531,12 +3531,12 @@
       "id": "hs1102eh48l",
       "name": "HS1102EH48L",
       "images": [
-        "assets/images/products/PV/HS1102EH48L/1.png",
-        "assets/images/products/PV/HS1102EH48L/2.png",
-        "assets/images/products/PV/HS1102EH48L/3.png",
-        "assets/images/products/PV/HS1102EH48L/4.png",
-        "assets/images/products/PV/HS1102EH48L/5.png",
-        "assets/images/products/PV/HS1102EH48L/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1102EH48L/6.png"
       ],
       "tabs": [
         [
@@ -3594,15 +3594,81 @@
       "video": " "
     },
     {
+      "id": "hs1022eh24L",
+      "name": "HS1022EH24L",
+      "images": [
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HS1022EH24L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS1022EH24L consists of single-phase 24V hybrid solar inverters engineered by Deutsche Power primarily for residential solar energy storage, backup power, and efficient self-consumption.",
+          "Built with a 24VDC storage interface and high-efficiency conversion topology, this inverter coordinates solar panels, battery storage, and utility power for dependable home operation.",
+          "Designed for single-phase solar-plus-storage installations, it supports steady daily cycling, battery charging control, and continuous load protection.",
+          "It includes valuable operational features such as automatic grid/battery switching, smart battery management, clear status telemetry, and built-in overload, surge, and short-circuit protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Single-Phase Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "24V Storage Support"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Modes"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Charging Control"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Battery Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Status Display Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Fast Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Reliable Cabinet Housing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
       "id": "on-grid-inverter",
       "name": "On-Grid Inverter",
       "images": [
-        "assets/images/products/PV/On-Grid/1.png",
-        "assets/images/products/PV/On-Grid/2.png",
-        "assets/images/products/PV/On-Grid/3.png",
-        "assets/images/products/PV/On-Grid/4.png",
-        "assets/images/products/PV/On-Grid/5.png",
-        "assets/images/products/PV/On-Grid/6.png"
+        "assets/images/products/PV/On-Grid Inverter/1.png",
+        "assets/images/products/PV/On-Grid Inverter/2.png",
+        "assets/images/products/PV/On-Grid Inverter/3.png",
+        "assets/images/products/PV/On-Grid Inverter/4.png",
+        "assets/images/products/PV/On-Grid Inverter/5.png",
+        "assets/images/products/PV/On-Grid Inverter/6.png"
       ],
       "tabs": [
         [
@@ -3663,12 +3729,12 @@
       "id": "off-grid-inverter",
       "name": "Off-Grid Inverter",
       "images": [
-        "assets/images/products/PV/Off-Grid/1.png",
-        "assets/images/products/PV/Off-Grid/2.png",
-        "assets/images/products/PV/Off-Grid/3.png",
-        "assets/images/products/PV/Off-Grid/4.png",
-        "assets/images/products/PV/Off-Grid/5.png",
-        "assets/images/products/PV/Off-Grid/6.png"
+        "assets/images/products/PV/Off-Grid Inverter/1.png",
+        "assets/images/products/PV/Off-Grid Inverter/2.png",
+        "assets/images/products/PV/Off-Grid Inverter/3.png",
+        "assets/images/products/PV/Off-Grid Inverter/4.png",
+        "assets/images/products/PV/Off-Grid Inverter/5.png",
+        "assets/images/products/PV/Off-Grid Inverter/6.png"
       ],
       "tabs": [
         [
@@ -3729,12 +3795,12 @@
       "id": "solar-system",
       "name": "Solar System",
       "images": [
-        "assets/images/products/PV/Solar-System/1.png",
-        "assets/images/products/PV/Solar-System/2.png",
-        "assets/images/products/PV/Solar-System/3.png",
-        "assets/images/products/PV/Solar-System/4.png",
-        "assets/images/products/PV/Solar-System/5.png",
-        "assets/images/products/PV/Solar-System/6.png"
+        "assets/images/products/PV/Solar System/1.png",
+        "assets/images/products/PV/Solar System/2.png",
+        "assets/images/products/PV/Solar System/3.png",
+        "assets/images/products/PV/Solar System/4.png",
+        "assets/images/products/PV/Solar System/5.png",
+        "assets/images/products/PV/Solar System/6.png"
       ],
       "tabs": [
         [
@@ -3792,15 +3858,81 @@
       "video": " "
     },
     {
+      "id": "hb1030eh048",
+      "name": "HB1030EH048",
+      "images": [
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1030EH048/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB1030EH048 consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar storage, whole-home backup, and efficient energy management.",
+          "Built with a 48VDC battery architecture and high-efficiency solar conversion, this inverter coordinates PV power, battery reserves, and utility grid supply seamlessly.",
+          "Rated in the 10 kW single-phase hybrid class, it supports substantial residential loads, solar self-consumption, and battery charging in one compact system.",
+          "It includes valuable operational features such as automatic backup switching, smart charge/discharge control, digital system monitoring, and multi-layer overload and fault protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "10kW Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery System"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Load Management"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Battery Charging"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Backup Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Digital Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Outage Switching"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Sturdy Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
       "id": "hb1100eh048",
       "name": "HB1100EH048",
       "images": [
-        "assets/images/products/PV/HB1100EH048/1.png",
-        "assets/images/products/PV/HB1100EH048/2.png",
-        "assets/images/products/PV/HB1100EH048/3.png",
-        "assets/images/products/PV/HB1100EH048/4.png",
-        "assets/images/products/PV/HB1100EH048/5.png",
-        "assets/images/products/PV/HB1100EH048/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB1100EH048/6.png"
       ],
       "tabs": [
         [
@@ -3861,12 +3993,12 @@
       "id": "hb3085eh048",
       "name": "HB3085EH048",
       "images": [
-        "assets/images/products/PV/HB3085EH048/1.png",
-        "assets/images/products/PV/HB3085EH048/2.png",
-        "assets/images/products/PV/HB3085EH048/3.png",
-        "assets/images/products/PV/HB3085EH048/4.png",
-        "assets/images/products/PV/HB3085EH048/5.png",
-        "assets/images/products/PV/HB3085EH048/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH048/6.png"
       ],
       "tabs": [
         [
@@ -3927,12 +4059,12 @@
       "id": "energy-storage-system",
       "name": "Energy Storage System",
       "images": [
-        "assets/images/products/PV/ESS/1.png",
-        "assets/images/products/PV/ESS/2.png",
-        "assets/images/products/PV/ESS/3.png",
-        "assets/images/products/PV/ESS/4.png",
-        "assets/images/products/PV/ESS/5.png",
-        "assets/images/products/PV/ESS/6.png"
+        "assets/images/products/PV/Energy Storage System/1.png",
+        "assets/images/products/PV/Energy Storage System/2.png",
+        "assets/images/products/PV/Energy Storage System/3.png",
+        "assets/images/products/PV/Energy Storage System/4.png",
+        "assets/images/products/PV/Energy Storage System/5.png",
+        "assets/images/products/PV/Energy Storage System/6.png"
       ],
       "tabs": [
         [
@@ -3990,15 +4122,81 @@
       "video": " "
     },
     {
+      "id": "hb3085eh600",
+      "name": "HB3085EH600",
+      "images": [
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3085EH600/4.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB3085EH600 (from the HB3085EH600~HB3200EH600 series) consists of three-phase high-voltage hybrid solar inverters engineered by Deutsche Power primarily for commercial and small industrial solar-plus-storage installations.",
+          "Built with high-voltage battery compatibility and three-phase hybrid power conversion, this series supports high-efficiency solar utilization and heavy commercial load management.",
+          "Spanning high-output commercial capacities across the HB3085EH600~HB3200EH600 family, these inverters deliver strong three-phase power for businesses and industrial facilities.",
+          "It includes valuable operational features such as smart charge/discharge control, seamless grid and backup switching, remote monitoring support, and full electrical and surge protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Three-Phase HV Hybrid"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "High-Voltage Storage Ready"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "High PV Utilization"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Commercial Load Control"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Storage Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Industrial Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Access"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Heavy-Duty Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
       "id": "hb3205eh600",
       "name": "HB3205EH600",
       "images": [
-        "assets/images/products/PV/HB3205EH600/1.png",
-        "assets/images/products/PV/HB3205EH600/2.png",
-        "assets/images/products/PV/HB3205EH600/3.png",
-        "assets/images/products/PV/HB3205EH600/4.png",
-        "assets/images/products/PV/HB3205EH600/5.png",
-        "assets/images/products/PV/HB3205EH600/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3205EH600/6.png"
       ],
       "tabs": [
         [
@@ -4059,12 +4257,12 @@
       "id": "hb3299eh800",
       "name": "HB3299EH800",
       "images": [
-        "assets/images/products/PV/HB3299EH800/1.png",
-        "assets/images/products/PV/HB3299EH800/2.png",
-        "assets/images/products/PV/HB3299EH800/3.png",
-        "assets/images/products/PV/HB3299EH800/4.png",
-        "assets/images/products/PV/HB3299EH800/5.png",
-        "assets/images/products/PV/HB3299EH800/6.png"
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/1.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/2.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/3.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/4.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/5.png",
+        "assets/images/products/PV/Hybrid Inverter/HB3299EH800/6.png"
       ],
       "tabs": [
         [
