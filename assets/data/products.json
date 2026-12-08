@@ -126,23 +126,22 @@
       "products": [
         {
           "id": "vrla-sla-fm-np-series",
-          "name": "NP-Normal",
+          "name": "Normal Series",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NP/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npl-series",
-          "name": "NPL-Deep Cycle",
+          "name": "Deep Cycle Series",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NPL/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npg-series",
-          "name": "NPG-Gel",
+          "name": "Gel Series",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NPG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
-       
         {
           "id": "gm-series-deep-cycle",
           "name": "GM Series",
@@ -232,6 +231,114 @@
           "name": "Solo Nova Hybrid Inverter",
           "image": "assets/images/products/PV/Solo-Nova/Cover.png",
           "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs3085eh48l-hs3150eh48l",
+          "name": "HS3085EH48L~HS3150EH48L",
+          "image": "assets/images/products/PV/HS3085EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs2085uh48l",
+          "name": "HS2085UH48L",
+          "image": "assets/images/products/PV/HS2085UH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs1120eh48l",
+          "name": "HS1120EH48L",
+          "image": "assets/images/products/PV/HS1120EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs1085eh48l",
+          "name": "HS1085EH48L",
+          "image": "assets/images/products/PV/HS1085EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hc1105eh48l",
+          "name": "HC1105EH48L",
+          "image": "assets/images/products/PV/HC1105EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hc1040eh48l",
+          "name": "HC1040EH48L",
+          "image": "assets/images/products/PV/HC1040EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hb2080uh048-hb2120uh048",
+          "name": "HB2080UH048~HB2120UH048",
+          "image": "assets/images/products/PV/HB2080UH048/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs3150eh48l",
+          "name": "HS3150EH48L",
+          "image": "assets/images/products/PV/HS3150EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hs1102eh48l",
+          "name": "HS1102EH48L",
+          "image": "assets/images/products/PV/HS1102EH48L/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "on-grid-inverter",
+          "name": "On-Grid Inverter",
+          "image": "assets/images/products/PV/On-Grid/Cover.png",
+          "subcategory": "On-Grid Inverter"
+        },
+        {
+          "id": "off-grid-inverter",
+          "name": "Off-Grid Inverter",
+          "image": "assets/images/products/PV/Off-Grid/Cover.png",
+          "subcategory": "Off-Grid Inverter"
+        },
+        {
+          "id": "solar-system",
+          "name": "Solar System",
+          "image": "assets/images/products/PV/Solar-System/Cover.png",
+          "subcategory": "Solar System"
+        },
+        {
+          "id": "hb1100eh048",
+          "name": "HB1100EH048",
+          "image": "assets/images/products/PV/HB1100EH048/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hb3085eh048",
+          "name": "HB3085EH048",
+          "image": "assets/images/products/PV/HB3085EH048/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "energy-storage-system",
+          "name": "Energy Storage System",
+          "image": "assets/images/products/PV/ESS/Cover.png",
+          "subcategory": "Energy Storage"
+        },
+        {
+          "id": "hb3205eh600",
+          "name": "HB3205EH600",
+          "image": "assets/images/products/PV/HB3205EH600/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "hb3299eh800",
+          "name": "HB3299EH800",
+          "image": "assets/images/products/PV/HB3299EH800/Cover.png",
+          "subcategory": "Hybrid Inverter"
+        },
+        {
+          "id": "fs050cl09",
+          "name": "FS050CL09",
+          "image": "assets/images/products/PV/FS050CL09/Cover.png",
+          "subcategory": "Energy Storage"
         }
       ]
     },

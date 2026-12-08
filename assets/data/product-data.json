@@ -1407,7 +1407,7 @@
     },
     {
       "id": "vrla-sla-fm-np-series",
-      "name": "NP-Normal",
+      "name": "Normal Series",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NP/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NP/2.png",
@@ -1418,7 +1418,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power NP-Normal consists of sealed maintenance-free lead-acid batteries engineered by DP Electronics primarily for UPS backup, emergency lighting, alarm systems, and general-purpose standby or cyclic equipment.",
+          "The Deutsche Power Normal Series consists of sealed maintenance-free lead-acid batteries engineered by DP Electronics primarily for UPS backup, emergency lighting, alarm systems, and general-purpose standby or cyclic equipment.",
           "Built with AGM non-woven glass mat separators and leak-resistant sealed construction, these batteries deliver low self-discharge and steady performance across float and cyclic duties.",
           "The lineup spans 6V and 12V models across compact and high-capacity configurations (such as 6V 1.2Ah–7.5Ah and 12V 1.3Ah–200Ah) with a catalog-stated design life of up to 15 years (5-year float life in standard NP configurations).",
           "It includes practical operational features such as maintenance-free operation, low self-discharge, multi-rate discharge capability, and compliance with UL, CE, RoHS, BS6290, EN61000-6-1, EN61000-6-3, FCC, ISO14001, and ISO9001 standards."
@@ -1473,7 +1473,7 @@
     },
     {
       "id": "vrla-sla-fm-npl-series",
-      "name": "NPL-Deep Cycle",
+      "name": "Deep Cycle Series",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NPL/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NPL/2.png",
@@ -1484,7 +1484,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power NPL-Deep Cycle consists of deep-cycle sealed lead-acid batteries engineered by DP Electronics primarily for solar and wind energy systems, telecommunications, and large UPS backup banks.",
+          "The Deutsche Power Deep Cycle Series consists of deep-cycle sealed lead-acid batteries engineered by DP Electronics primarily for solar and wind energy systems, telecommunications, and large UPS backup banks.",
           "Built with reinforced plates, deep-cycle lead-acid engineering, and low self-discharge characteristics, these batteries support repeated charge/discharge cycles alongside continuous float operation.",
           "The lineup covers 6V (100Ah–220Ah) and 12V (12Ah–250Ah) capacities with a catalog-stated design life of up to 15 years (8-year float life in standard NPL configurations).",
           "It includes practical operational features such as maintenance-free sealed handling, dependable deep-cycle recovery, and compliance with UL, CE, RoHS, BS6290, EN61000-6-1, EN61000-6-3, and IATA A67 standards."
@@ -1539,7 +1539,7 @@
     },
     {
       "id": "vrla-sla-fm-npg-series",
-      "name": "NPG-Gel",
+      "name": "Gel Series",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NPG/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NPG/2.png",
@@ -1550,7 +1550,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power NPG-Gel consists of deep-cycle gel electrolyte batteries engineered by DP Electronics primarily for photovoltaic energy storage, stationary backup systems, and demanding cyclic installations.",
+          "The Deutsche Power Gel Series consists of deep-cycle gel electrolyte batteries engineered by DP Electronics primarily for photovoltaic energy storage, stationary backup systems, and demanding cyclic installations.",
           "Built with thixotropic silica gel electrolyte, heavy-duty lead-calcium-tin grids, and over 99% internal gas recombination, these batteries deliver strong deep-discharge recovery and flexible vertical or horizontal mounting.",
           "The series features a catalog-stated design life of up to 15 years (10-year float life at 25°C / 77°F in standard 12V gel configurations) and supports up to 500 cycles at 80% depth of discharge.",
           "It includes practical operational features such as self-sealing safety valves (2–5 psi), wide operating temperature tolerance (-35°C to +45°C), optional V0 flame-retardant ABS cases, and UL approval (MH28022)."
@@ -1603,7 +1603,6 @@
       ],
       "video": " "
     },
-    
     {
       "id": "opzv-series-2v-cell",
       "name": "OPzV Series, 2V Cell",
@@ -2997,6 +2996,1194 @@
             "name": "TECHNICAL SPECIFICATIONS"
           }
         ]
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs3085eh48l-hs3150eh48l",
+      "name": "HS3085EH48L~HS3150EH48L",
+      "images": [
+        "assets/images/products/PV/HS3085EH48L/1.png",
+        "assets/images/products/PV/HS3085EH48L/2.png",
+        "assets/images/products/PV/HS3085EH48L/3.png",
+        "assets/images/products/PV/HS3085EH48L/4.png",
+        "assets/images/products/PV/HS3085EH48L/5.png",
+        "assets/images/products/PV/HS3085EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS3085EH48L~HS3150EH48L series consists of three-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar energy storage, smart home loads, and backup power applications.",
+          "Built with a 48VDC battery architecture and multi-mode hybrid operation, these inverters balance solar generation, battery charging and discharging, and utility or generator feeds for steady three-phase output.",
+          "The series spans three-phase residential and light commercial capacities from 8.5 kW up to 15 kW, supporting scalable solar self-consumption and reliable outage protection.",
+          "It includes valuable operational features such as seamless grid and backup switching, intelligent battery management, remote system monitoring, and comprehensive electrical and surge protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Three-Phase Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Architecture"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Modes"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Scalable Solar Storage"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Generator Support"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Clear Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote System Monitoring"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Durable Enclosure Design"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs2085uh48l",
+      "name": "HS2085UH48L",
+      "images": [
+        "assets/images/products/PV/HS2085UH48L/1.png",
+        "assets/images/products/PV/HS2085UH48L/2.png",
+        "assets/images/products/PV/HS2085UH48L/3.png",
+        "assets/images/products/PV/HS2085UH48L/4.png",
+        "assets/images/products/PV/HS2085UH48L/5.png",
+        "assets/images/products/PV/HS2085UH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS2085UH48L (part of the HS2085UH48L~HS2120UH48L family) consists of 48V hybrid solar inverters engineered by Deutsche Power primarily for household energy storage, split/multi-phase backup loads, and solar self-consumption.",
+          "Built with a 48VDC storage interface and high-efficiency power conversion, this inverter coordinates PV array input, battery reserves, and utility power to maintain continuous household power.",
+          "The series covers high-output residential capacities across the 8.5 kW to 12 kW tier, providing dependable backup power for modern home appliances and critical circuits.",
+          "It includes valuable operational features such as automatic grid/battery mode switching, battery charge/discharge optimization, smart monitoring support, and built-in overload, short-circuit, and voltage protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "High PV Efficiency"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Storage Interface"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Automated Mode Switching"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Home Storage Ready"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Flexible Power Routing"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "System Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Fast Outage Recovery"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Telemetry Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Reliable Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs1120eh48l",
+      "name": "HS1120EH48L",
+      "images": [
+        "assets/images/products/PV/HS1120EH48L/1.png",
+        "assets/images/products/PV/HS1120EH48L/2.png",
+        "assets/images/products/PV/HS1120EH48L/3.png",
+        "assets/images/products/PV/HS1120EH48L/4.png",
+        "assets/images/products/PV/HS1120EH48L/5.png",
+        "assets/images/products/PV/HS1120EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS1120EH48L (from the HS1120EH48L~HS1150EH48L family) consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for high-load residential solar storage and backup power systems.",
+          "Built around a 48VDC battery bank and dual MPPT solar tracking, this inverter maximizes solar harvesting while delivering clean AC power to home and light commercial loads.",
+          "Rated in the 12 kW single-phase tier (within the 12–15 kW family range), it handles heavy household demand, energy storage, and grid-interactive operation smoothly.",
+          "It includes valuable operational features such as customizable charge/discharge scheduling, seamless utility/battery switching, communication and monitoring options, and multi-layer electrical safety protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "12kW Single-Phase Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Support"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Charge Discharge Scheduling"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Dual MPPT Tracking"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Hybrid Grid Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Interactive Display Interface"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Uninterrupted Load Backup"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Smart Monitoring Access"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Heavy-Duty Chassis"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs1085eh48l",
+      "name": "HS1085EH48L",
+      "images": [
+        "assets/images/products/PV/HS1085EH48L/1.png",
+        "assets/images/products/PV/HS1085EH48L/2.png",
+        "assets/images/products/PV/HS1085EH48L/3.png",
+        "assets/images/products/PV/HS1085EH48L/4.png",
+        "assets/images/products/PV/HS1085EH48L/5.png",
+        "assets/images/products/PV/HS1085EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS1085EH48L consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar energy storage, backup power, and compact off-grid or hybrid installations.",
+          "Built with a 48VDC battery input supporting lead-acid and lithium batteries alongside solar PV and AC grid inputs, this unit provides flexible energy management across varying weather and grid conditions.",
+          "Engineered as an 8.5 kW single-phase hybrid inverter, it balances solar charging, battery reserve support, and continuous load supply for homes and small offices.",
+          "It includes valuable operational features such as intelligent battery charging, seamless grid/off-grid transitions, monitoring interfaces, and comprehensive protections against overload, overvoltage, and short circuits."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Single-Phase Hybrid Design"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Lithium Lead-Acid"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Priority"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Efficient Solar Charging"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Off-Grid Ready"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Front Control Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Rapid Backup Switching"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Compact Wall Mount"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hc1105eh48l",
+      "name": "HC1105EH48L",
+      "images": [
+        "assets/images/products/PV/HC1105EH48L/1.png",
+        "assets/images/products/PV/HC1105EH48L/2.png",
+        "assets/images/products/PV/HC1105EH48L/3.png",
+        "assets/images/products/PV/HC1105EH48L/4.png",
+        "assets/images/products/PV/HC1105EH48L/5.png",
+        "assets/images/products/PV/HC1105EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HC1105EH48L (from the HC1105EH48L~HC1160EH48L series) consists of 48V hybrid solar inverters engineered by Deutsche Power primarily for residential and light commercial energy storage, generator-backed sites, and solar self-consumption.",
+          "Built with a 48VDC battery architecture and generator-compatible power staging, this series coordinates PV energy, battery storage, and generator or utility inputs cleanly.",
+          "Covering high-capacity single-phase requirements across the HC1105EH48L~HC1160EH48L range, these inverters deliver strong continuous output for energy-intensive loads.",
+          "It includes valuable operational features such as generator input support, programmable charging/discharging modes, digital status monitoring, and full protection against faults, surges, and overloads."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "High-Capacity Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Bank"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Programmable Operating Modes"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Storage Ready"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Generator Compatible Input"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Digital Status Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Smooth Power Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Option"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Rugged System Enclosure"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hc1040eh48l",
+      "name": "HC1040EH48L",
+      "images": [
+        "assets/images/products/PV/HC1040EH48L/1.png",
+        "assets/images/products/PV/HC1040EH48L/2.png",
+        "assets/images/products/PV/HC1040EH48L/3.png",
+        "assets/images/products/PV/HC1040EH48L/4.png",
+        "assets/images/products/PV/HC1040EH48L/5.png",
+        "assets/images/products/PV/HC1040EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HC1040EH48L (from the HC1040EH48L~HC1066EH48L series) consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for compact residential solar storage, home backup, and energy-saving applications.",
+          "Built with a 48VDC storage interface and efficient solar-to-AC conversion, this inverter manages daily solar harvesting, battery charging, and grid interaction with quiet, dependable operation.",
+          "Spanning compact single-phase capacities across the HC1040EH48L~HC1066EH48L series, it provides practical power backup for essential home electronics and lighting.",
+          "It includes valuable operational features such as automatic grid/battery switching, smart battery charging management, clear status indicators, and integrated overload, surge, and short-circuit safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Compact Hybrid Inverter"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Storage Support"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Charging Control"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Self-Consumption"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Backup Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Clear Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Switching Mode"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "System Monitoring Ready"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Space-Saving Housing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hb2080uh048-hb2120uh048",
+      "name": "HB2080UH048~HB2120UH048",
+      "images": [
+        "assets/images/products/PV/HB2080UH048/1.png",
+        "assets/images/products/PV/HB2080UH048/2.png",
+        "assets/images/products/PV/HB2080UH048/3.png",
+        "assets/images/products/PV/HB2080UH048/4.png",
+        "assets/images/products/PV/HB2080UH048/5.png",
+        "assets/images/products/PV/HB2080UH048/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB2080UH048~HB2120UH048 series consists of 48V hybrid solar inverters engineered by Deutsche Power primarily for residential energy storage, split/multi-phase power distribution, and dependable backup power.",
+          "Built with a 48VDC battery bank interface and high-efficiency conversion stages, these inverters support solar charging, battery reserve management, and grid-assisted operation.",
+          "The series covers 8 kW to 12 kW power ratings across the HB2080UH048~HB2120UH048 lineup, delivering strong output capacity for whole-home loads and critical circuits.",
+          "It includes valuable operational features such as automatic transfer during outages, intelligent battery protection, real-time monitoring support, and comprehensive overload and fault safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "8kW-12kW Hybrid Power"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Interface"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Intelligent Load Control"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Battery Storage"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Multi-Source Power Input"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Operational Display Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Automatic Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Durable Cabinet Design"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs3150eh48l",
+      "name": "HS3150EH48L",
+      "images": [
+        "assets/images/products/PV/HS3150EH48L/1.png",
+        "assets/images/products/PV/HS3150EH48L/2.png",
+        "assets/images/products/PV/HS3150EH48L/3.png",
+        "assets/images/products/PV/HS3150EH48L/4.png",
+        "assets/images/products/PV/HS3150EH48L/5.png",
+        "assets/images/products/PV/HS3150EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS3150EH48L consists of three-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for commercial, light industrial, and large residential solar storage systems.",
+          "Built around a 48VDC battery architecture with dual MPPT solar tracking and three-phase AC output, this inverter optimizes solar yield and balances multi-phase loads.",
+          "Rated at 15 kW three-phase output, it provides high-capacity solar-plus-storage performance for facilities requiring balanced three-phase power and backup continuity.",
+          "It includes valuable operational features such as customizable charge/discharge strategies, seamless grid and backup operation, communication interfaces, and full electrical fault protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "15kW Three-Phase Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Architecture"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Dual MPPT Solar"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Tariff Scheduling"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Balanced Three-Phase Loads"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Touchscreen Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Backup Switching"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Ready"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Industrial Grade Enclosure"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hs1102eh48l",
+      "name": "HS1102EH48L",
+      "images": [
+        "assets/images/products/PV/HS1102EH48L/1.png",
+        "assets/images/products/PV/HS1102EH48L/2.png",
+        "assets/images/products/PV/HS1102EH48L/3.png",
+        "assets/images/products/PV/HS1102EH48L/4.png",
+        "assets/images/products/PV/HS1102EH48L/5.png",
+        "assets/images/products/PV/HS1102EH48L/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HS1102EH48L consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar energy storage, backup power, and efficient self-consumption.",
+          "Built with a 48VDC storage interface and high-efficiency conversion topology, this inverter coordinates solar panels, battery storage, and utility power for dependable home operation.",
+          "Designed for single-phase solar-plus-storage installations, it supports steady daily cycling, battery charging control, and continuous load protection.",
+          "It includes valuable operational features such as automatic grid/battery switching, smart battery management, clear status telemetry, and built-in overload, surge, and short-circuit protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Single-Phase Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Storage Support"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Modes"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Charging Control"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Battery Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Status Display Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Fast Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Reliable Cabinet Housing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "on-grid-inverter",
+      "name": "On-Grid Inverter",
+      "images": [
+        "assets/images/products/PV/On-Grid/1.png",
+        "assets/images/products/PV/On-Grid/2.png",
+        "assets/images/products/PV/On-Grid/3.png",
+        "assets/images/products/PV/On-Grid/4.png",
+        "assets/images/products/PV/On-Grid/5.png",
+        "assets/images/products/PV/On-Grid/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche On-Grid Inverter line consists of grid-tied solar inverters engineered by Deutsche Power primarily for residential, commercial, and utility-connected photovoltaic systems.",
+          "Built with high-efficiency DC-to-AC conversion and precision MPPT tracking, these inverters synchronize solar generation directly with the utility grid to maximize energy yield.",
+          "Engineered for grid-tied solar installations, they help lower electricity bills and feed surplus solar energy smoothly into compatible utility networks.",
+          "It includes valuable operational features such as anti-islanding protection, wide MPPT voltage tracking, smart grid monitoring, and comprehensive overvoltage, overcurrent, and thermal safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "High Conversion Efficiency"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Precision MPPT Tracking"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Synchronization"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Maximized Solar Yield"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Wide Voltage Range"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Status Indicator Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Anti-Islanding Protection"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Smart Grid Monitoring"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Weather-Resilient Housing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "off-grid-inverter",
+      "name": "Off-Grid Inverter",
+      "images": [
+        "assets/images/products/PV/Off-Grid/1.png",
+        "assets/images/products/PV/Off-Grid/2.png",
+        "assets/images/products/PV/Off-Grid/3.png",
+        "assets/images/products/PV/Off-Grid/4.png",
+        "assets/images/products/PV/Off-Grid/5.png",
+        "assets/images/products/PV/Off-Grid/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche Off-Grid Inverter line consists of standalone solar energy storage inverters engineered by Deutsche Power primarily for remote locations, off-grid homes, cabins, and independent backup power systems.",
+          "Built with integrated solar charging control and battery bank management, these inverters generate stable AC power independently of utility grid availability.",
+          "Engineered for standalone solar storage setups, they support battery charging, load regulation, and dependable off-grid power delivery.",
+          "It includes valuable operational features such as configurable AC/solar charging priority, battery overcharge and deep-discharge protection, system status display, and surge and overload safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Standalone AC Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Battery Bank Management"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Integrated Solar Charger"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Configurable Charge Priority"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Off-Grid Load Support"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "LCD Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Battery Discharge Protection"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "System Telemetry Access"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Durable System Casing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "solar-system",
+      "name": "Solar System",
+      "images": [
+        "assets/images/products/PV/Solar-System/1.png",
+        "assets/images/products/PV/Solar-System/2.png",
+        "assets/images/products/PV/Solar-System/3.png",
+        "assets/images/products/PV/Solar-System/4.png",
+        "assets/images/products/PV/Solar-System/5.png",
+        "assets/images/products/PV/Solar-System/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche Solar System solutions consist of integrated solar generation and energy storage packages engineered by Deutsche Power primarily for residential, commercial, and distributed energy applications.",
+          "Built around coordinated solar conversion, battery storage compatibility, and smart power control, these systems streamline clean energy deployment and daily load management.",
+          "Engineered for scalable residential and commercial solar setups, they help optimize self-consumption, reduce grid reliance, and maintain power availability.",
+          "It includes valuable operational features such as coordinated solar and storage control, smart energy scheduling, system monitoring options, and comprehensive safety and fault protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Integrated Solar Architecture"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Scalable System Capacity"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Storage Ready Design"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Optimization"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Hybrid Compatibility"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "System Monitoring Interface"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Reliable Backup Support"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Status Tracking"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Streamlined Installation"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hb1100eh048",
+      "name": "HB1100EH048",
+      "images": [
+        "assets/images/products/PV/HB1100EH048/1.png",
+        "assets/images/products/PV/HB1100EH048/2.png",
+        "assets/images/products/PV/HB1100EH048/3.png",
+        "assets/images/products/PV/HB1100EH048/4.png",
+        "assets/images/products/PV/HB1100EH048/5.png",
+        "assets/images/products/PV/HB1100EH048/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB1100EH048 consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar storage, whole-home backup, and efficient energy management.",
+          "Built with a 48VDC battery architecture and high-efficiency solar conversion, this inverter coordinates PV power, battery reserves, and utility grid supply seamlessly.",
+          "Rated in the 10 kW single-phase hybrid class, it supports substantial residential loads, solar self-consumption, and battery charging in one compact system.",
+          "It includes valuable operational features such as automatic backup switching, smart charge/discharge control, digital system monitoring, and multi-layer overload and fault protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "10kW Hybrid Output"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery System"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Load Management"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Solar Battery Charging"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Backup Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Digital Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Outage Switching"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Sturdy Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hb3085eh048",
+      "name": "HB3085EH048",
+      "images": [
+        "assets/images/products/PV/HB3085EH048/1.png",
+        "assets/images/products/PV/HB3085EH048/2.png",
+        "assets/images/products/PV/HB3085EH048/3.png",
+        "assets/images/products/PV/HB3085EH048/4.png",
+        "assets/images/products/PV/HB3085EH048/5.png",
+        "assets/images/products/PV/HB3085EH048/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB3085EH048 consists of three-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for three-phase residential, commercial, and light industrial solar storage systems.",
+          "Built with a 48VDC battery bank interface and three-phase hybrid power conversion, this inverter balances solar input, battery storage, and three-phase AC loads.",
+          "Rated at 8.5 kW three-phase output, it delivers stable multi-phase power for facilities seeking solar self-consumption and dependable battery backup.",
+          "It includes valuable operational features such as automatic grid/battery switching, smart battery charging control, real-time monitoring support, and comprehensive overload, surge, and fault protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "8.5kW Three-Phase Hybrid"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "48V Battery Interface"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Three-Phase Solar Storage"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Power Scheduling"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Generator Support"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "System Display Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Access"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Durable Cabinet Housing"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "energy-storage-system",
+      "name": "Energy Storage System",
+      "images": [
+        "assets/images/products/PV/ESS/1.png",
+        "assets/images/products/PV/ESS/2.png",
+        "assets/images/products/PV/ESS/3.png",
+        "assets/images/products/PV/ESS/4.png",
+        "assets/images/products/PV/ESS/5.png",
+        "assets/images/products/PV/ESS/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche Energy Storage System (ESS) solutions consist of integrated energy storage architectures engineered by Deutsche Power primarily for residential, commercial, and industrial power management.",
+          "Built with coordinated power conversion, energy storage integration, and intelligent control logic, these systems store excess solar or off-peak energy for peak-shaving and backup use.",
+          "Engineered for scalable energy storage deployments, they support continuous power availability, peak demand reduction, and flexible renewable integration.",
+          "It includes valuable operational features such as smart charge/discharge scheduling, centralized system telemetry, multi-mode backup operation, and comprehensive safety and thermal protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Integrated Storage System"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Scalable Energy Capacity"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Peak Shaving Control"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Smart Battery Integration"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Solar Grid Compatibility"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Centralized Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Uninterrupted Backup Power"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Energy Telemetry"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Modular Cabinet Design"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hb3205eh600",
+      "name": "HB3205EH600",
+      "images": [
+        "assets/images/products/PV/HB3205EH600/1.png",
+        "assets/images/products/PV/HB3205EH600/2.png",
+        "assets/images/products/PV/HB3205EH600/3.png",
+        "assets/images/products/PV/HB3205EH600/4.png",
+        "assets/images/products/PV/HB3205EH600/5.png",
+        "assets/images/products/PV/HB3205EH600/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB3205EH600 (from the HB3205EH600~HB3305EH600 series) consists of three-phase high-voltage hybrid solar inverters engineered by Deutsche Power primarily for commercial and small industrial solar-plus-storage installations.",
+          "Built with high-voltage battery compatibility and three-phase hybrid power conversion, this series supports high-efficiency solar utilization and heavy commercial load management.",
+          "Spanning high-output commercial capacities across the HB3205EH600~HB3305EH600 family, these inverters deliver strong three-phase power for businesses and industrial facilities.",
+          "It includes valuable operational features such as smart charge/discharge control, seamless grid and backup switching, remote monitoring support, and full electrical and surge protections."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Three-Phase HV Hybrid"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "High-Voltage Storage Ready"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "High PV Utilization"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Commercial Load Control"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Grid Storage Integration"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Industrial Status Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Seamless Backup Transfer"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Monitoring Access"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Heavy-Duty Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "hb3299eh800",
+      "name": "HB3299EH800",
+      "images": [
+        "assets/images/products/PV/HB3299EH800/1.png",
+        "assets/images/products/PV/HB3299EH800/2.png",
+        "assets/images/products/PV/HB3299EH800/3.png",
+        "assets/images/products/PV/HB3299EH800/4.png",
+        "assets/images/products/PV/HB3299EH800/5.png",
+        "assets/images/products/PV/HB3299EH800/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche HB3299EH800 (from the HB3299EH800~HB3635EH800 family) consists of three-phase high-voltage hybrid solar inverters engineered by Deutsche Power primarily for commercial and small industrial solar energy storage applications.",
+          "Built with high-voltage battery compatibility and generous PV input headroom (supporting up to twice rated power across the series), these inverters maximize commercial solar harvesting and storage efficiency.",
+          "Covering high-capacity commercial and industrial tiers across the HB3299EH800~HB3635EH800 lineup, they provide robust three-phase conversion for demanding facilities.",
+          "It includes valuable operational features such as programmable energy storage modes, grid-interactive and backup operation, smart telemetry support, and comprehensive fault and surge safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "High-Power HV Hybrid"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Up To 2x PV"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "High-Voltage Battery Bank"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Tariff Operation"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Commercial Grid Support"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "System Control Display"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Reliable Backup Switching"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote Telemetry Support"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Commercial Grade Enclosure"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
+      ],
+      "video": " "
+    },
+    {
+      "id": "fs050cl09",
+      "name": "FS050CL09",
+      "images": [
+        "assets/images/products/PV/FS050CL09/1.png",
+        "assets/images/products/PV/FS050CL09/2.png",
+        "assets/images/products/PV/FS050CL09/3.png",
+        "assets/images/products/PV/FS050CL09/4.png",
+        "assets/images/products/PV/FS050CL09/5.png",
+        "assets/images/products/PV/FS050CL09/6.png"
+      ],
+      "tabs": [
+        [
+          "The Deutsche FS050CL09 (part of the FS050CL09~FS100CL15 & FS125CH15 family) consists of commercial and industrial energy storage converters engineered by Deutsche Power primarily for large-scale battery storage, microgrids, and facility peak management.",
+          "Built for bidirectional energy conversion and industrial duty, these converters manage battery charging and discharging efficiently across commercial and utility-scale storage banks.",
+          "Spanning commercial and industrial converter ratings across the FS050CL09~FS100CL15 & FS125CH15 series, they support high-demand energy storage systems and microgrid stabilization.",
+          "It includes valuable operational features such as bidirectional power control, industrial protection and diagnostic telemetry, grid-support capabilities, and comprehensive fault and thermal safeguards."
+        ],
+        [
+          {
+            "icon": "assets/icons/44.svg",
+            "name": "Bidirectional Storage Converter"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Commercial Industrial Scale"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Battery Bank Conversion"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Peak Demand Control"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Microgrid Ready Operation"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Diagnostic Status Panel"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Rapid Power Regulation"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Remote System Telemetry"
+          },
+          {
+            "icon": "assets/icons/48.svg",
+            "name": "Industrial Cabinet Build"
+          },
+          {
+            "icon": "assets/icons/10.svg",
+            "name": "Comprehensive Safety Protections"
+          }
+        ],
+        [],
+        [],
+        []
       ],
       "video": " "
     },
