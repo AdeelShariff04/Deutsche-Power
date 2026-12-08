@@ -1407,7 +1407,7 @@
     },
     {
       "id": "vrla-sla-fm-np-series",
-      "name": "VRLA/SLA FM-NP Series",
+      "name": "NP-Normal",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NP/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NP/2.png",
@@ -1418,7 +1418,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power VRLA/SLA FM-NP Series consists of sealed maintenance-free lead-acid batteries engineered by DP Electronics primarily for UPS backup, emergency lighting, alarm systems, and general-purpose standby or cyclic equipment.",
+          "The Deutsche Power NP-Normal consists of sealed maintenance-free lead-acid batteries engineered by DP Electronics primarily for UPS backup, emergency lighting, alarm systems, and general-purpose standby or cyclic equipment.",
           "Built with AGM non-woven glass mat separators and leak-resistant sealed construction, these batteries deliver low self-discharge and steady performance across float and cyclic duties.",
           "The lineup spans 6V and 12V models across compact and high-capacity configurations (such as 6V 1.2Ah–7.5Ah and 12V 1.3Ah–200Ah) with a catalog-stated design life of up to 15 years (5-year float life in standard NP configurations).",
           "It includes practical operational features such as maintenance-free operation, low self-discharge, multi-rate discharge capability, and compliance with UL, CE, RoHS, BS6290, EN61000-6-1, EN61000-6-3, FCC, ISO14001, and ISO9001 standards."
@@ -1473,7 +1473,7 @@
     },
     {
       "id": "vrla-sla-fm-npl-series",
-      "name": "VRLA/SLA FM-NPL Series",
+      "name": "NPL-Deep Cycle",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NPL/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NPL/2.png",
@@ -1484,7 +1484,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power VRLA/SLA FM-NPL Series consists of deep-cycle sealed lead-acid batteries engineered by DP Electronics primarily for solar and wind energy systems, telecommunications, and large UPS backup banks.",
+          "The Deutsche Power NPL-Deep Cycle consists of deep-cycle sealed lead-acid batteries engineered by DP Electronics primarily for solar and wind energy systems, telecommunications, and large UPS backup banks.",
           "Built with reinforced plates, deep-cycle lead-acid engineering, and low self-discharge characteristics, these batteries support repeated charge/discharge cycles alongside continuous float operation.",
           "The lineup covers 6V (100Ah–220Ah) and 12V (12Ah–250Ah) capacities with a catalog-stated design life of up to 15 years (8-year float life in standard NPL configurations).",
           "It includes practical operational features such as maintenance-free sealed handling, dependable deep-cycle recovery, and compliance with UL, CE, RoHS, BS6290, EN61000-6-1, EN61000-6-3, and IATA A67 standards."
@@ -1539,7 +1539,7 @@
     },
     {
       "id": "vrla-sla-fm-npg-series",
-      "name": "VRLA/SLA FM-NPG Series",
+      "name": "NPG-Gel",
       "images": [
         "assets/images/products/Storage/VRLA-SLA/FM-NPG/1.png",
         "assets/images/products/Storage/VRLA-SLA/FM-NPG/2.png",
@@ -1550,7 +1550,7 @@
       ],
       "tabs": [
         [
-          "The Deutsche Power VRLA/SLA FM-NPG Series consists of deep-cycle gel electrolyte batteries engineered by DP Electronics primarily for photovoltaic energy storage, stationary backup systems, and demanding cyclic installations.",
+          "The Deutsche Power NPG-Gel consists of deep-cycle gel electrolyte batteries engineered by DP Electronics primarily for photovoltaic energy storage, stationary backup systems, and demanding cyclic installations.",
           "Built with thixotropic silica gel electrolyte, heavy-duty lead-calcium-tin grids, and over 99% internal gas recombination, these batteries deliver strong deep-discharge recovery and flexible vertical or horizontal mounting.",
           "The series features a catalog-stated design life of up to 15 years (10-year float life at 25°C / 77°F in standard 12V gel configurations) and supports up to 500 cycles at 80% depth of discharge.",
           "It includes practical operational features such as self-sealing safety valves (2–5 psi), wide operating temperature tolerance (-35°C to +45°C), optional V0 flame-retardant ABS cases, and UL approval (MH28022)."
@@ -1603,72 +1603,7 @@
       ],
       "video": " "
     },
-    {
-      "id": "vrla-sla-ft-npg-series",
-      "name": "VRLA/SLA FT-NPG Series",
-      "images": [
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/1.png",
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/2.png",
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/3.png",
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/4.png",
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/5.png",
-        "assets/images/products/Storage/VRLA-SLA/FT-NPG/6.png"
-      ],
-      "tabs": [
-        [
-          "The Deutsche Power VRLA/SLA FT-NPG Series consists of front-terminal deep-cycle gel batteries engineered by DP Electronics primarily for telecommunications cabinets, rack-mounted power systems, and space-conscious backup installations.",
-          "Built with a tall, narrow front-terminal profile, flip-up terminal protection covers, gel electrolyte filling, and a corrugated separator, these batteries simplify rack integration and front-access maintenance.",
-          "The series offers a catalog-stated design life of 12 to 15 years for long-duration standby and deep-cycle backup applications.",
-          "It includes practical operational features such as convenient front-terminal cabling, low-maintenance sealed gel operation, and compliance with BS6290, EN61000-6-1, EN61000-6-3, IATA A67, and UL standards."
-        ],
-        [
-          {
-            "icon": "assets/icons/24.svg",
-            "name": "Front Terminal Layout"
-          },
-          {
-            "icon": "assets/icons/54.svg",
-            "name": "Gel Electrolyte Filling"
-          },
-          {
-            "icon": "assets/icons/57.svg",
-            "name": "Deep-Cycle Engineering"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Tall Narrow Footprint"
-          },
-          {
-            "icon": "assets/icons/25.svg",
-            "name": "Corrugated Separator Design"
-          },
-          {
-            "icon": "assets/icons/27.svg",
-            "name": "Easy Front Maintenance"
-          },
-          {
-            "icon": "assets/icons/39.svg",
-            "name": "Cabinet Rack Friendly"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Long Standby Life"
-          },
-          {
-            "icon": "assets/icons/52.svg",
-            "name": "Protected Terminal Cover"
-          },
-          {
-            "icon": "assets/icons/26.svg",
-            "name": "UL Certified Standards"
-          }
-        ],
-        [],
-        [],
-        []
-      ],
-      "video": " "
-    },
+    
     {
       "id": "opzv-series-2v-cell",
       "name": "OPzV Series, 2V Cell",

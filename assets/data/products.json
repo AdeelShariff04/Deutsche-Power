@@ -126,28 +126,23 @@
       "products": [
         {
           "id": "vrla-sla-fm-np-series",
-          "name": "VRLA/SLA FM-NP Series",
+          "name": "NP-Normal",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NP/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npl-series",
-          "name": "VRLA/SLA FM-NPL Series",
+          "name": "NPL-Deep Cycle",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NPL/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
         {
           "id": "vrla-sla-fm-npg-series",
-          "name": "VRLA/SLA FM-NPG Series",
+          "name": "NPG-Gel",
           "image": "assets/images/products/Storage/VRLA-SLA/FM-NPG/Cover.png",
           "subcategory": "VRLA/SLA Batteries"
         },
-        {
-          "id": "vrla-sla-ft-npg-series",
-          "name": "VRLA/SLA FT-NPG Series",
-          "image": "assets/images/products/Storage/VRLA-SLA/FT-NPG/Cover.png",
-          "subcategory": "VRLA/SLA Batteries"
-        },
+       
         {
           "id": "gm-series-deep-cycle",
           "name": "GM Series",
