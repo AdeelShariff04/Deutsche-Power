@@ -3606,47 +3606,47 @@
       ],
       "tabs": [
         [
-          "The Deutsche HS1022EH24L consists of single-phase 24V hybrid solar inverters engineered by Deutsche Power primarily for residential solar energy storage, backup power, and efficient self-consumption.",
-          "Built with a 24VDC storage interface and high-efficiency conversion topology, this inverter coordinates solar panels, battery storage, and utility power for dependable home operation.",
-          "Designed for single-phase solar-plus-storage installations, it supports steady daily cycling, battery charging control, and continuous load protection.",
-          "It includes valuable operational features such as automatic grid/battery switching, smart battery management, clear status telemetry, and built-in overload, surge, and short-circuit protections."
+          "The Deutsche HS1022EH24L consists of compact 24V solar energy storage inverters engineered by Deutsche Power primarily for grid-connected solar optimization, home backup power, and efficient self-consumption.",
+          "Built with a 24VDC battery architecture (20~33VDC operating range) compatible with lead-acid, gel, and lithium batteries, this wall-mounted unit supports bypass output even without a battery and includes a battery activation function.",
+          "Rated in the 2.2 kW / 2400VA class (with 2.2 kW and 3.3 kW family options, 230Vac pure sine wave output, up to 93.8% peak efficiency, and PV input power up to twice rated power), it enables full-power charging and full-power load operation simultaneously.",
+          "It includes valuable operational features such as a 10ms typical transfer time, UPS-mode AC input (170~280Vac), RS485 communication with optional Wi-Fi/4G monitoring, indoor wall-mount installation, and comprehensive voltage, frequency, overload, short-circuit, and thermal protections."
         ],
         [
           {
             "icon": "assets/icons/44.svg",
-            "name": "Single-Phase Hybrid Output"
+            "name": "Up To 2x PV"
           },
           {
             "icon": "assets/icons/55.svg",
-            "name": "24V Storage Support"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Smart Energy Modes"
-          },
-          {
-            "icon": "assets/icons/43.svg",
-            "name": "Solar Charging Control"
+            "name": "24V Battery Support"
           },
           {
             "icon": "assets/icons/47.svg",
-            "name": "Grid Battery Integration"
+            "name": "Battery-Free Bypass Output"
           },
           {
-            "icon": "assets/icons/56.svg",
-            "name": "Status Display Panel"
+            "icon": "assets/icons/28.svg",
+            "name": "Full-Power Charge Load"
           },
           {
             "icon": "assets/icons/52.svg",
-            "name": "Fast Backup Transfer"
+            "name": "10ms Transfer Time"
+          },
+          {
+            "icon": "assets/icons/43.svg",
+            "name": "Grid-Connected Optimization"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "Indoor Wall Mount"
           },
           {
             "icon": "assets/icons/8.svg",
-            "name": "Remote Monitoring Support"
+            "name": "RS485 Wi-Fi 4G"
           },
           {
             "icon": "assets/icons/48.svg",
-            "name": "Reliable Cabinet Housing"
+            "name": "Multi-Chemistry Compatibility"
           },
           {
             "icon": "assets/icons/10.svg",
@@ -3792,72 +3792,6 @@
       "video": " "
     },
     {
-      "id": "solar-system",
-      "name": "Solar System",
-      "images": [
-        "assets/images/products/PV/Solar System/1.png",
-        "assets/images/products/PV/Solar System/2.png",
-        "assets/images/products/PV/Solar System/3.png",
-        "assets/images/products/PV/Solar System/4.png",
-        "assets/images/products/PV/Solar System/5.png",
-        "assets/images/products/PV/Solar System/6.png"
-      ],
-      "tabs": [
-        [
-          "The Deutsche Solar System solutions consist of integrated solar generation and energy storage packages engineered by Deutsche Power primarily for residential, commercial, and distributed energy applications.",
-          "Built around coordinated solar conversion, battery storage compatibility, and smart power control, these systems streamline clean energy deployment and daily load management.",
-          "Engineered for scalable residential and commercial solar setups, they help optimize self-consumption, reduce grid reliance, and maintain power availability.",
-          "It includes valuable operational features such as coordinated solar and storage control, smart energy scheduling, system monitoring options, and comprehensive safety and fault protections."
-        ],
-        [
-          {
-            "icon": "assets/icons/44.svg",
-            "name": "Integrated Solar Architecture"
-          },
-          {
-            "icon": "assets/icons/43.svg",
-            "name": "Scalable System Capacity"
-          },
-          {
-            "icon": "assets/icons/55.svg",
-            "name": "Storage Ready Design"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Smart Energy Optimization"
-          },
-          {
-            "icon": "assets/icons/47.svg",
-            "name": "Grid Hybrid Compatibility"
-          },
-          {
-            "icon": "assets/icons/56.svg",
-            "name": "System Monitoring Interface"
-          },
-          {
-            "icon": "assets/icons/52.svg",
-            "name": "Reliable Backup Support"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Remote Status Tracking"
-          },
-          {
-            "icon": "assets/icons/48.svg",
-            "name": "Streamlined Installation"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Comprehensive Safety Protections"
-          }
-        ],
-        [],
-        [],
-        []
-      ],
-      "video": " "
-    },
-    {
       "id": "hb1030eh048",
       "name": "HB1030EH048",
       "images": [
@@ -3870,39 +3804,39 @@
       ],
       "tabs": [
         [
-          "The Deutsche HB1030EH048 consists of single-phase 48V hybrid solar inverters engineered by Deutsche Power primarily for residential solar storage, whole-home backup, and efficient energy management.",
-          "Built with a 48VDC battery architecture and high-efficiency solar conversion, this inverter coordinates PV power, battery reserves, and utility grid supply seamlessly.",
-          "Rated in the 10 kW single-phase hybrid class, it supports substantial residential loads, solar self-consumption, and battery charging in one compact system.",
-          "It includes valuable operational features such as automatic backup switching, smart charge/discharge control, digital system monitoring, and multi-layer overload and fault protections."
+          "The Deutsche HB1030EH048 (part of the HB1030EH048~HB1080EH048 residential solar energy storage family) consists of solar-plus-storage inverters engineered by Deutsche Power primarily for household solar generation, battery storage, and reliable backup power.",
+          "Built with coordinated solar PV conversion, battery bank storage, and smart energy management, these systems convert daytime solar energy into usable power and stored reserves for homes and light commercial loads.",
+          "Engineered across the HB1030EH048~HB1080EH048 residential storage tier, this solution supports daily solar self-consumption, outage protection, and expandable energy storage setups.",
+          "It includes valuable operational features such as automatic grid and battery mode management, smart charge and discharge control, clear system monitoring, and comprehensive electrical, surge, and thermal protections."
         ],
         [
           {
             "icon": "assets/icons/44.svg",
-            "name": "10kW Hybrid Output"
+            "name": "Residential Solar Storage"
           },
           {
             "icon": "assets/icons/55.svg",
-            "name": "48V Battery System"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Smart Load Management"
+            "name": "Battery Reserve Integration"
           },
           {
             "icon": "assets/icons/43.svg",
-            "name": "Solar Battery Charging"
+            "name": "Solar Self-Consumption"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Smart Energy Control"
           },
           {
             "icon": "assets/icons/47.svg",
-            "name": "Grid Backup Integration"
+            "name": "Grid Backup Operation"
           },
           {
             "icon": "assets/icons/56.svg",
-            "name": "Digital Status Display"
+            "name": "System Status Display"
           },
           {
             "icon": "assets/icons/52.svg",
-            "name": "Seamless Outage Switching"
+            "name": "Seamless Outage Backup"
           },
           {
             "icon": "assets/icons/8.svg",
@@ -3910,7 +3844,7 @@
           },
           {
             "icon": "assets/icons/48.svg",
-            "name": "Sturdy Cabinet Build"
+            "name": "Durable System Enclosure"
           },
           {
             "icon": "assets/icons/10.svg",
@@ -4056,72 +3990,6 @@
       "video": " "
     },
     {
-      "id": "energy-storage-system",
-      "name": "Energy Storage System",
-      "images": [
-        "assets/images/products/PV/Energy Storage System/1.png",
-        "assets/images/products/PV/Energy Storage System/2.png",
-        "assets/images/products/PV/Energy Storage System/3.png",
-        "assets/images/products/PV/Energy Storage System/4.png",
-        "assets/images/products/PV/Energy Storage System/5.png",
-        "assets/images/products/PV/Energy Storage System/6.png"
-      ],
-      "tabs": [
-        [
-          "The Deutsche Energy Storage System (ESS) solutions consist of integrated energy storage architectures engineered by Deutsche Power primarily for residential, commercial, and industrial power management.",
-          "Built with coordinated power conversion, energy storage integration, and intelligent control logic, these systems store excess solar or off-peak energy for peak-shaving and backup use.",
-          "Engineered for scalable energy storage deployments, they support continuous power availability, peak demand reduction, and flexible renewable integration.",
-          "It includes valuable operational features such as smart charge/discharge scheduling, centralized system telemetry, multi-mode backup operation, and comprehensive safety and thermal protections."
-        ],
-        [
-          {
-            "icon": "assets/icons/44.svg",
-            "name": "Integrated Storage System"
-          },
-          {
-            "icon": "assets/icons/43.svg",
-            "name": "Scalable Energy Capacity"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Peak Shaving Control"
-          },
-          {
-            "icon": "assets/icons/55.svg",
-            "name": "Smart Battery Integration"
-          },
-          {
-            "icon": "assets/icons/47.svg",
-            "name": "Solar Grid Compatibility"
-          },
-          {
-            "icon": "assets/icons/56.svg",
-            "name": "Centralized Status Display"
-          },
-          {
-            "icon": "assets/icons/52.svg",
-            "name": "Uninterrupted Backup Power"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Remote Energy Telemetry"
-          },
-          {
-            "icon": "assets/icons/48.svg",
-            "name": "Modular Cabinet Design"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Comprehensive Safety Protections"
-          }
-        ],
-        [],
-        [],
-        []
-      ],
-      "video": " "
-    },
-    {
       "id": "hb3085eh600",
       "name": "HB3085EH600",
       "images": [
@@ -4134,47 +4002,47 @@
       ],
       "tabs": [
         [
-          "The Deutsche HB3085EH600 (from the HB3085EH600~HB3200EH600 series) consists of three-phase high-voltage hybrid solar inverters engineered by Deutsche Power primarily for commercial and small industrial solar-plus-storage installations.",
-          "Built with high-voltage battery compatibility and three-phase hybrid power conversion, this series supports high-efficiency solar utilization and heavy commercial load management.",
-          "Spanning high-output commercial capacities across the HB3085EH600~HB3200EH600 family, these inverters deliver strong three-phase power for businesses and industrial facilities.",
-          "It includes valuable operational features such as smart charge/discharge control, seamless grid and backup switching, remote monitoring support, and full electrical and surge protections."
+          "The Deutsche HB3085EH600 (part of the HB3085EH600~HB3200EH600 energy storage system family) consists of high-capacity energy storage solutions engineered by Deutsche Power primarily for commercial, industrial, off-grid, and telecom backup applications.",
+          "Built with dual MPPT solar input (supporting PV array power up to twice rated power), three-stage charge/discharge conversion, and battery/load bypass capability, these systems route solar, battery, and grid power across home, commercial, and industrial loads.",
+          "Engineered for scalable commercial and industrial energy storage deployments, they support flexible switching between grid-connected, off-grid, and bypass modes with time-of-use charge/discharge scheduling to reduce peak electricity costs.",
+          "It includes valuable operational features such as an IP66 outdoor-ready enclosure, high-definition touchscreen interface, soft-start/soft-shutdown with battery activation, and multi-layer BMS, anti-islanding, surge, overload, short-circuit, and thermal protections."
         ],
         [
           {
             "icon": "assets/icons/44.svg",
-            "name": "Three-Phase HV Hybrid"
-          },
-          {
-            "icon": "assets/icons/55.svg",
-            "name": "High-Voltage Storage Ready"
+            "name": "Dual MPPT Storage"
           },
           {
             "icon": "assets/icons/43.svg",
-            "name": "High PV Utilization"
-          },
-          {
-            "icon": "assets/icons/28.svg",
-            "name": "Commercial Load Control"
-          },
-          {
-            "icon": "assets/icons/47.svg",
-            "name": "Grid Storage Integration"
-          },
-          {
-            "icon": "assets/icons/56.svg",
-            "name": "Industrial Status Display"
-          },
-          {
-            "icon": "assets/icons/52.svg",
-            "name": "Seamless Backup Transfer"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Remote Monitoring Access"
+            "name": "Up To 2x PV"
           },
           {
             "icon": "assets/icons/48.svg",
-            "name": "Heavy-Duty Cabinet Build"
+            "name": "IP66 Outdoor Rating"
+          },
+          {
+            "icon": "assets/icons/55.svg",
+            "name": "Three-Stage Conversion"
+          },
+          {
+            "icon": "assets/icons/28.svg",
+            "name": "Time-Of-Use Scheduling"
+          },
+          {
+            "icon": "assets/icons/47.svg",
+            "name": "Multi-Mode Grid Bypass"
+          },
+          {
+            "icon": "assets/icons/56.svg",
+            "name": "HD Touchscreen Interface"
+          },
+          {
+            "icon": "assets/icons/52.svg",
+            "name": "Soft Start Activation"
+          },
+          {
+            "icon": "assets/icons/8.svg",
+            "name": "Smart Energy Telemetry"
           },
           {
             "icon": "assets/icons/10.svg",

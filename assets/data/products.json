@@ -305,12 +305,6 @@
           "subcategory": "Off-Grid Inverter"
         },
         {
-          "id": "solar-system",
-          "name": "Solar System",
-          "image": "assets/images/products/PV/SolarSystem/Cover.png",
-          "subcategory": "Solar System"
-        },
-        {
           "id": "hb1100eh048",
           "name": "HB1100EH048",
           "image": "assets/images/products/PV/Hybrid Inverter/HB1100EH048/Cover.png",
@@ -328,12 +322,7 @@
           "image": "assets/images/products/PV/Hybrid Inverter/HB3085EH048/Cover.png",
           "subcategory": "Hybrid Inverter"
         },
-        {
-          "id": "energy-storage-system",
-          "name": "Energy Storage System",
-          "image": "assets/images/products/PV/Energy Storage System/Cover.png",
-          "subcategory": "Energy Storage"
-        },
+
         {
           "id": "hb3085eh600",
           "name": "HB3085EH600",
