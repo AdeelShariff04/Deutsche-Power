@@ -186,42 +186,55 @@
         }
       ]
     },
+    
+       {
+  "id": "digital",
+  "name": "Digital",
+  "products": [
     {
-      "id": "digital",
-      "name": "Digital",
-      "products": [
-        {
-          "id": "micro-data-center",
-          "name": "Dual-rack Micro DC",
-          "image": "assets/images/service/service-1.png",
-          "subcategory": "Data Center Solutions"
-        },
-        {
-          "id": "modular-data-center",
-          "name": "Modular DC",
-          "image": "assets/images/service/service-1.png",
-          "subcategory": "Data Center Solutions"
-        },
-        {
-          "id": "container-data-center",
-          "name": "Container DC",
-          "image": "assets/images/service/service-1.png",
-          "subcategory": "Data Center Solutions"
-        },
-        {
-          "id": "power-distribution-unit-it",
-          "name": "Power Distribution Unit",
-          "image": "assets/images/service/service-1.png",
-          "subcategory": "Infrastructure Equipment"
-        },
-        {
-          "id": "server-rack",
-          "name": "Server Rack",
-          "image": "assets/images/service/service-1.png",
-          "subcategory": "Infrastructure Equipment"
-        }
-      ]
+      "id": "edgecoolwave-precision-cooling",
+      "name": "EDGECOOLWave",
+      "image": "assets/images/products/Digital/EdgeCoolWave/Cover.png",
+      "subcategory": "Cooling & Thermal Management"
     },
+    {
+      "id": "edgecoolchip-liquid-cooling",
+      "name": "EdgeCoolChip",
+      "image": "assets/images/products/Digital/EdgeCoolChip/Cover.png",
+      "subcategory": "Cooling & Thermal Management"
+    },
+    {
+      "id": "rackedge-pod-mini-data-center",
+      "name": "RackEdge POD",
+      "image": "assets/images/products/Digital/RackEdgePOD/Cover.png",
+      "subcategory": "Rack, Power & Monitoring"
+    },
+    {
+      "id": "edgerack-server-network-rack",
+      "name": "EdgeRack",
+      "image": "assets/images/products/Digital/EdgeRack/Cover.png",
+      "subcategory": "Rack, Power & Monitoring"
+    },
+    {
+      "id": "edge-pdu-series",
+      "name": "Edge PDU",
+      "image": "assets/images/products/Digital/EdgePDU/Cover.png",
+      "subcategory": "Rack, Power & Monitoring"
+    },
+    {
+      "id": "elekra-sts-static-transfer-switch",
+      "name": "Elekra STS",
+      "image": "assets/images/products/Digital/ElekraSTS/Cover.png",
+      "subcategory": "Rack, Power & Monitoring"
+    },
+    {
+      "id": "commandvision-management-platform",
+      "name": "CommandVision",
+      "image": "assets/images/products/Digital/CommandVision/Cover.png",
+      "subcategory": "Rack, Power & Monitoring"
+    }
+  ]
+},
     {
       "id": "photovoltaic",
       "name": "PV Inverter",
@@ -404,7 +417,7 @@
         {
           "id": "environmental-sensor",
           "name": "Environmental Sensor",
-          "image": "assets/images/service/service-1.png",
+          "image": "assets/images/products/SmartSolution/Sensor/Cover.png",
           "subcategory": "RMS Compliance"
         },
         {
@@ -416,13 +429,13 @@
         {
           "id": "snmp",
           "name": "SNMP",
-          "image": "assets/images/service/service-1.png",
+          "image": "assets/images/products/SmartSolution/SNMP/Cover.png",
           "subcategory": "RMS Compliance"
         },
         {
           "id": "modbus",
           "name": "Modbus",
-          "image": "assets/images/service/service-1.png",
+          "image": "assets/images/products/SmartSolution/Modbus/Cover.png",
           "subcategory": "RMS Compliance"
         }
       ]

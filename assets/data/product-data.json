@@ -2594,335 +2594,543 @@
       "video": ""
     },
     {
-      "id": "micro-data-center",
-      "name": "Single and Multirack Micro Data Center",
-      "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+    "id": "edgecoolwave-precision-cooling",
+    "name": "EDGECOOLWave Precision Cooling Systems",
+    "images": [
+      "assets/images/products/Digital/EdgeCoolWave/1.png",
+      "assets/images/products/Digital/EdgeCoolWave/2.png",
+      "assets/images/products/Digital/EdgeCoolWave/3.png",
+      "assets/images/products/Digital/EdgeCoolWave/4.png",
+      "assets/images/products/Digital/EdgeCoolWave/5.png",
+      "assets/images/products/Digital/EdgeCoolWave/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power EDGECOOLWave™ Precision Cooling Systems consist of precision temperature and humidity control units engineered by DP Electronics primarily for data centers, edge racks, telecom and battery rooms, and other mission-critical spaces.",
+        "Built in Front-Flow, Downflow, and Upflow airflow configurations with direct-expansion (air-cool), chilled-water (CW), and dual-circuit cooling, these systems use inverter compressors, electronic expansion valves, and EC fans for continuous 24×365 operation.",
+        "The series spans 3.7 kW to 80 kW across the ECWR rack-mounted models (3.7–15 kW), ECWC small and medium room models (7.5–60 kW), and ECW front-flow models (12.5–80 kW).",
+        "It includes valuable operational features such as a color touchscreen HMI, group control of up to 64 units, RS-485 with optional SNMP, chiller-out air-cool failover on eligible models, and R410A refrigerant."
       ],
-      "tabs": [
-        [
-          "Single and Multirack Micro Data Center is a Deutsche Power single- and multi-rack micro data center solution developed for compact edge IT installations. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "product name identifies rack-scale data-center deployment; specifications not provided. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "No independently verifiable model-specific certification or regulatory standard is stated in the supplied source section. Do not represent a certification as confirmed without supporting documentation.",
-          "Project verification: Obtain model drawings, rated electrical and environmental limits, applicable codes and current declarations of conformity before specification or purchase."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
-          },
-          {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
-          }
-        ],
-        [],
-        [],
-        []
+      [
+        {
+          "icon": "assets/icons/29.svg",
+          "name": "Close-Coupled Precision Cooling"
+        },
+        {
+          "icon": "assets/icons/2.svg",
+          "name": "Variable-Speed Inverter Compressor"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Stepless EC Fan Control"
+        },
+        {
+          "icon": "assets/icons/25.svg",
+          "name": "Dual-Circuit Failover"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "Touchscreen HMI Diagnostics"
+        },
+        {
+          "icon": "assets/icons/47.svg",
+          "name": "Group Control Up to 64 Units"
+        },
+        {
+          "icon": "assets/icons/23.svg",
+          "name": "RS-485 and SNMP Connectivity"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Leakage and Condensate Protection"
+        },
+        {
+          "icon": "assets/icons/45.svg",
+          "name": "Event Logging and Runtime Tracking"
+        },
+        {
+          "icon": "assets/icons/33.svg",
+          "name": "Rack-Mount Edge Models"
+        }
       ],
-      "video": " "
-    },
-    {
-      "id": "modular-data-center",
-      "name": "Modular Data Center",
-      "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+      [
+        "assets/images/products/EdgeCoolWave/TechSpec-ECW-FrontFlow.png",
+        "assets/images/products/EdgeCoolWave/TechSpec-ECWR-RackMounted.png",
+        "assets/images/products/EdgeCoolWave/TechSpec-ECWC-Room.png"
       ],
-      "tabs": [
-        [
-          "Modular Data Center is a Deutsche Power modular data center solution developed for organizations planning scalable IT infrastructure. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "modular data-center concept; module-level specifications not provided. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "No independently verifiable model-specific certification or regulatory standard is stated in the supplied source section. Do not represent a certification as confirmed without supporting documentation.",
-          "Project verification: Obtain model drawings, rated electrical and environmental limits, applicable codes and current declarations of conformity before specification or purchase."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
-          },
-          {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
-          }
-        ],
-        [],
-        [],
-        []
+      [
+        "assets/images/products/EdgeCoolWave/PortGuide.png"
       ],
-      "video": ""
-    },
-    {
-      "id": "container-data-center",
-      "name": "Container Data Center",
-      "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+      [
+        {
+          "file": "assets/product-documents/EDGECOOLWave_PrecessionCooling.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "rackedge-pod-mini-data-center",
+    "name": "RackEdge POD Mini Data Center",
+    "images": [
+      "assets/images/products/Digital/RackEdgePOD/1.png",
+      "assets/images/products/Digital/RackEdgePOD/2.png",
+      "assets/images/products/Digital/RackEdgePOD/3.png",
+      "assets/images/products/Digital/RackEdgePOD/4.png",
+      "assets/images/products/Digital/RackEdgePOD/5.png",
+      "assets/images/products/Digital/RackEdgePOD/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power RackEdge POD™ Mini Data Center consists of factory-assembled, all-in-one IT enclosures engineered by DP Electronics primarily for edge computing sites, branch offices, telecom sites, and small to large enterprise computer rooms.",
+        "Built with an integrated 19-inch rack, online double-conversion UPS, precision cooling, power distribution, monitoring, and access control, the pod arrives preinstalled and factory-tested without needing a dedicated computer room.",
+        "The series is offered in 27U and 42U rack sizes (models DP-MDC-42-(1)-E and DP-MDC-42-(1)-I) with a 6 kVA standard UPS (3, 10, 20, and 30 kVA optional) and a 3.7 kW standard cooling unit (7.2, 12, and 25 kW optional).",
+        "It includes valuable operational features such as a 10-inch touch panel, web and Modbus-TCP monitoring, water leak and smoke detection, 3-in-one door access control, optional SMS alarms and FM200/NOVEC fire extinguishing, and noise below 50 dB excluding the condenser."
       ],
-      "tabs": [
-        [
-          "Container Data Center is a Deutsche Power containerized data center solution developed for deployable IT and infrastructure installations. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "container-based data-center concept; specifications not provided. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "No independently verifiable model-specific certification or regulatory standard is stated in the supplied source section. Do not represent a certification as confirmed without supporting documentation.",
-          "Project verification: Obtain model drawings, rated electrical and environmental limits, applicable codes and current declarations of conformity before specification or purchase."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
-          },
-          {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
-          }
-        ],
-        [],
-        [],
-        []
+      [
+        {
+          "icon": "assets/icons/33.svg",
+          "name": "All-in-One Integrated Rack"
+        },
+        {
+          "icon": "assets/icons/42.svg",
+          "name": "Integrated Online UPS"
+        },
+        {
+          "icon": "assets/icons/29.svg",
+          "name": "Inverter Precision Cooling"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "10-Inch Touch Panel Display"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Intelligent Remote Management"
+        },
+        {
+          "icon": "assets/icons/46.svg",
+          "name": "Multi-Stage Automatic Alarms"
+        },
+        {
+          "icon": "assets/icons/26.svg",
+          "name": "3-in-1 Access Control"
+        },
+        {
+          "icon": "assets/icons/48.svg",
+          "name": "Dust Protection and Noise Insulation"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Optional Fire Suppression"
+        },
+        {
+          "icon": "assets/icons/25.svg",
+          "name": "Fast Plug-and-Play Deployment"
+        }
       ],
-      "video": " "
-    },
-    {
-      "id": "power-distribution-unit-it",
-      "name": "Power Distribution Unit",
-      "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+      [
+        "assets/images/products/RackEdgePOD/TechSpec.png"
       ],
-      "tabs": [
-        [
-          "Power Distribution Unit is a Deutsche Power IT rack power distribution unit developed for rack-based IT and communications equipment. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "rack-level power distribution; outlet and electrical configuration vary by model. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "Applicable standards: EN55022, GB9254.",
-          "System integration: Check the hardware or software revision, supported communication protocols, equipment compatibility and relevant installation or cybersecurity requirements for the exact deployment."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
-          },
-          {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
-          }
-        ],
-        [],
-        [],
-        []
+      [
+        "assets/images/products/RackEdgePOD/PortGuide.png"
       ],
-      "video": " "
-    },
-    {
-      "id": "server-rack",
-      "name": "Server Rack",
-      "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+      [
+        {
+          "file": "assets/product-documents/EdgeRack(POD)_MDC_ DeutschePower_v 1.2.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "edgerack-server-network-rack",
+    "name": "EdgeRack Server & Network Racks",
+    "images": [
+      "assets/images/products/Digital/EdgeRack/1.png",
+      "assets/images/products/Digital/EdgeRack/2.png",
+      "assets/images/products/Digital/EdgeRack/3.png",
+      "assets/images/products/Digital/EdgeRack/4.png",
+      "assets/images/products/Digital/EdgeRack/5.png",
+      "assets/images/products/Digital/EdgeRack/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power EdgeRack™ series consists of 19-inch server and network rack enclosures engineered by DP Electronics primarily for high-density environments, data centers, and telecommunication hubs.",
+        "Built with a robust frame, perforated front door and split rear doors at a 77% open perforation rate, a tool-less top panel with four cable entry points, zero-U PDU and cable brackets, and EIA 310-E compliant 19-inch mounting rails, these racks maximize airflow and cable management.",
+        "The series spans 19 models from 4U to 48U in 600 mm and 800 mm widths and 600 mm to 1200 mm depths, supporting up to 3,000 lbs (1,360 kg) static load, or up to 2,000 kg when reinforced on request.",
+        "It includes valuable operational features such as optional smart electronic locking, environmental monitoring integration, fan kits, copper bus bars, and compliance with EIA 310-E, UL 2416, and RoHS and REACH."
       ],
-      "tabs": [
-        [
-          "Server Rack is a Deutsche Power server rack enclosure developed for servers, switches and structured IT equipment. Its design and application focus reflect the product family described in the original Deutsche Power catalog.",
-          "rack enclosure product category; dimensions and load ratings not provided. These capabilities support selection of a suitable solution for the intended power, energy, lighting or infrastructure application.",
-          "No independently verifiable model-specific certification or regulatory standard is stated in the supplied source section. Do not represent a certification as confirmed without supporting documentation.",
-          "Project verification: Obtain model drawings, rated electrical and environmental limits, applicable codes and current declarations of conformity before specification or purchase."
-        ],
-        [
-          {
-            "icon": "assets/icons/1.svg",
-            "name": "Application"
-          },
-          {
-            "icon": "assets/icons/2.svg",
-            "name": "Product family"
-          },
-          {
-            "icon": "assets/icons/3.svg",
-            "name": "Feature 3"
-          },
-          {
-            "icon": "assets/icons/4.svg",
-            "name": "Feature 4"
-          },
-          {
-            "icon": "assets/icons/5.svg",
-            "name": "Feature 5"
-          },
-          {
-            "icon": "assets/icons/6.svg",
-            "name": "Feature 6"
-          },
-          {
-            "icon": "assets/icons/7.svg",
-            "name": "Feature 7"
-          },
-          {
-            "icon": "assets/icons/8.svg",
-            "name": "Feature 8"
-          },
-          {
-            "icon": "assets/icons/9.svg",
-            "name": "Feature 9"
-          },
-          {
-            "icon": "assets/icons/10.svg",
-            "name": "Feature 10"
-          }
-        ],
-        [],
-        [],
-        []
+      [
+        {
+          "icon": "assets/icons/33.svg",
+          "name": "EIA 310-E 19-Inch Rails"
+        },
+        {
+          "icon": "assets/icons/18.svg",
+          "name": "Heavy-Duty Load Capacity"
+        },
+        {
+          "icon": "assets/icons/29.svg",
+          "name": "77% Perforated Airflow Doors"
+        },
+        {
+          "icon": "assets/icons/25.svg",
+          "name": "High-Density Top Panel"
+        },
+        {
+          "icon": "assets/icons/47.svg",
+          "name": "Zero-U PDU Brackets"
+        },
+        {
+          "icon": "assets/icons/26.svg",
+          "name": "UL 2416 and RoHS Compliance"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Electronic Access Locking"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Environmental Monitoring Integration"
+        },
+        {
+          "icon": "assets/icons/2.svg",
+          "name": "Wide Model Range 4U to 48U"
+        },
+        {
+          "icon": "assets/icons/1.svg",
+          "name": "Custom Engineering Options"
+        }
       ],
-      "video": " "
-    },
+      [
+        "assets/images/products/EdgeRack/TechSpec.png"
+      ],
+      [
+        "assets/images/products/EdgeRack/PortGuide.png"
+      ],
+      [
+        {
+          "file": "assets/product-documents/EdgeRack_DeutschePower_v1.2.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "edge-pdu-series",
+    "name": "Edge PDU Series",
+    "images": [
+      "assets/images/products/Digital/EdgePDU/1.png",
+      "assets/images/products/Digital/EdgePDU/2.png",
+      "assets/images/products/Digital/EdgePDU/3.png",
+      "assets/images/products/Digital/EdgePDU/4.png",
+      "assets/images/products/Digital/EdgePDU/5.png",
+      "assets/images/products/Digital/EdgePDU/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power Edge PDU Series consists of network and IT grade rack power distribution units engineered by DP Electronics primarily for AI and GPU computing facilities, enterprise data centers, cloud and colocation infrastructure, and edge network closets.",
+        "Built in Basic, Metered, Monitored, and Switched variants within heavy-duty sheet metal enclosures, these units support both vertical (0U) and horizontal (1U/2U) installation.",
+        "The series spans 10A to 63A rated input across 110V to 460V AC, single-phase and three-phase, with 6 to 42 outlet positions per strip and made-to-order higher-capacity builds.",
+        "It includes valuable operational features such as IEC (C13/C19/C39), BS, NEMA, and GB sockets, surge and lightning protection, SNMP (v1/v2/v3), Telnet, and Modbus access, outlet-level remote switching with overload cut-off on switched models, and optional temperature, humidity, smoke, water, and door sensors."
+      ],
+      [
+        {
+          "icon": "assets/icons/1.svg",
+          "name": "High Current Input up to 63A"
+        },
+        {
+          "icon": "assets/icons/2.svg",
+          "name": "Wide 110V to 460V Input Range"
+        },
+        {
+          "icon": "assets/icons/33.svg",
+          "name": "Vertical 0U and Horizontal 1U/2U Mounting"
+        },
+        {
+          "icon": "assets/icons/24.svg",
+          "name": "High Outlet Density up to 42"
+        },
+        {
+          "icon": "assets/icons/23.svg",
+          "name": "Global Socket Standards"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "Local LED/LCD Metering"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Remote Outlet Switching"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Surge and Overload Protection"
+        },
+        {
+          "icon": "assets/icons/45.svg",
+          "name": "Event Logging and Historical Data"
+        },
+        {
+          "icon": "assets/icons/46.svg",
+          "name": "Automated Alarm Notification"
+        }
+      ],
+      [
+        "assets/images/products/EdgePDU/TechSpec.png"
+      ],
+      [
+        "assets/images/products/EdgePDU/PortGuide.png"
+      ],
+      [
+        {
+          "file": "assets/product-documents/EdgePDU_DeutschePower_v1.2.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "edgecoolchip-liquid-cooling",
+    "name": "EdgeCoolChip Direct-to-Chip Liquid Cooling",
+    "images": [
+      "assets/images/products/Digital/EdgeCoolChip/1.png",
+      "assets/images/products/Digital/EdgeCoolChip/2.png",
+      "assets/images/products/Digital/EdgeCoolChip/3.png",
+      "assets/images/products/Digital/EdgeCoolChip/4.png",
+      "assets/images/products/Digital/EdgeCoolChip/5.png",
+      "assets/images/products/Digital/EdgeCoolChip/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power EdgeCoolChip™ Series consists of direct-to-chip cold plate liquid cooling systems engineered by DP Electronics primarily for AI factories, HPC clusters, and hyperscale data centers.",
+        "Built around 316L stainless-steel brazed plate heat exchangers with a 3°C approach temperature, N+1 hot-swappable VFD pumps, dual AC/DC power feeds, and warm-water supply from 15°C to 45°C, these systems enable compressor-free cooling for most of the year.",
+        "The series spans ECC-Row CDUs from 450 kW to 2,300 kW, rack-mounted air-to-liquid CDUs of 12 kW (4U) and 25 kW (8U), in-rack manifolds for 65 kW to 200 kW racks, and prefabricated SS316L ring loops.",
+        "It includes valuable operational features such as real-time coolant telemetry, addressable leak detection, ring-network control of up to 16 CDUs, Modbus, SNMPv3, BACnet IP, and Redfish connectivity, and compliance with CE, UL 60335-2-40 / UL 1995, IEC 62368-1, and ISO 9001/14001/45001."
+      ],
+      [
+        {
+          "icon": "assets/icons/29.svg",
+          "name": "High Temperature Water Operation"
+        },
+        {
+          "icon": "assets/icons/1.svg",
+          "name": "Scalable CDUs up to 2,300 kW"
+        },
+        {
+          "icon": "assets/icons/25.svg",
+          "name": "N+1 Hot-Swappable Pumps"
+        },
+        {
+          "icon": "assets/icons/42.svg",
+          "name": "Dual AC/DC Power Redundancy"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Full-Chain Leak Prevention"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Variable-Frequency Flow Control"
+        },
+        {
+          "icon": "assets/icons/45.svg",
+          "name": "Coolant Quality Telemetry"
+        },
+        {
+          "icon": "assets/icons/23.svg",
+          "name": "Multi-Protocol DCIM Connectivity"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "10-Inch HD Touch Interface"
+        },
+        {
+          "icon": "assets/icons/26.svg",
+          "name": "CE, UL and ISO Certified"
+        }
+      ],
+      [
+        "assets/images/products/EdgeCoolChip/TechSpec-ECC-Row.png",
+        "assets/images/products/EdgeCoolChip/TechSpec-ECC-RackCDU.png",
+        "assets/images/products/EdgeCoolChip/TechSpec-ECC-Manifolds.png"
+      ],
+      [
+        "assets/images/products/EdgeCoolChip/PortGuide.png"
+      ],
+      [
+        {
+          "file": "assets/product-documents/EDGECOOLChip_LiquidCooing_DeutschePower_v1.1.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "elekra-sts-static-transfer-switch",
+    "name": "Elekra STS Static Transfer Switch",
+    "images": [
+      "assets/images/products/Digital/ElekraSTS/1.png",
+      "assets/images/products/Digital/ElekraSTS/2.png",
+      "assets/images/products/Digital/ElekraSTS/3.png",
+      "assets/images/products/Digital/ElekraSTS/4.png",
+      "assets/images/products/Digital/ElekraSTS/5.png",
+      "assets/images/products/Digital/ElekraSTS/6.png"
+    ],
+    "tabs": [
+      [
+        "The DeutschePower Elekra STS consists of rack-mount static transfer switches engineered by DP Electronics primarily for converting single-power-supply IT equipment to a redundant dual-source power structure.",
+        "Built with thyristor (SCR) switching, dual-source isolation that switches neutral and live wires simultaneously, and a full-digital microcontroller design, these units transfer the load to the backup source without interruption when the mains becomes abnormal.",
+        "The series spans 16A to 125A across models JSTS112-16LI to JSTS112-125P in 1U to 3U rack heights, with load capacities from 3.52 kVA to 27.5 kVA at 220V.",
+        "It includes valuable operational features such as a typical transfer time of 3 ms or less, voltage and polarity self-identification, overload, over-voltage, over-temperature, and short-circuit protection, RS485 with an optional SNMP adapter, and SNMP v3 and TLS security."
+      ],
+      [
+        {
+          "icon": "assets/icons/1.svg",
+          "name": "Dual Source Redundancy"
+        },
+        {
+          "icon": "assets/icons/2.svg",
+          "name": "Fast Transfer Under 5 ms"
+        },
+        {
+          "icon": "assets/icons/25.svg",
+          "name": "Simultaneous Neutral and Live Switching"
+        },
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Full-Digital Microcontroller"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Overload and Short-Circuit Protection"
+        },
+        {
+          "icon": "assets/icons/46.svg",
+          "name": "Polarity Error Alarms"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "Real-Time Voltage Display"
+        },
+        {
+          "icon": "assets/icons/23.svg",
+          "name": "RS485 and SNMP Communication"
+        },
+        {
+          "icon": "assets/icons/33.svg",
+          "name": "1U to 3U Rack Mount"
+        },
+        {
+          "icon": "assets/icons/24.svg",
+          "name": "C13, C19, IEC 309 and Copper Bar Outputs"
+        }
+      ],
+      [
+        "assets/images/products/ElekraSTS/TechSpec-Models.png",
+        "assets/images/products/ElekraSTS/TechSpec-Specifications.png"
+      ],
+      [
+        "assets/images/products/ElekraSTS/PortGuide.png"
+      ],
+      [
+        {
+          "file": "assets/product-documents/DeutschePower_Elekra_STS_Datasheet.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+  {
+    "id": "commandvision-management-platform",
+    "name": "CommandVision Monitoring & Management Platform",
+    "images": [
+      "assets/images/products/Digital/CommandVision/1.png",
+      "assets/images/products/Digital/CommandVision/2.png",
+      "assets/images/products/Digital/CommandVision/3.png",
+      "assets/images/products/Digital/CommandVision/4.png",
+      "assets/images/products/Digital/CommandVision/5.png",
+      "assets/images/products/Digital/CommandVision/6.png"
+    ],
+    "tabs": [
+      [
+        "The Deutsche Power CommandVision™ Management & Analytics Platform consists of unified monitoring hardware and central software engineered by DP Electronics primarily for data centers, telecom BTS sites, banks and ATMs, healthcare cold storage, and remote industrial sites.",
+        "Built on a multi-protocol architecture with Modbus-RTU, Modbus-TCP, SNMP v1/v2/v3, and BACnet southbound and SNMP, Modbus, BACnet, MQTT, and REST API northbound, it connects edge monitoring hosts to a centralized NOC dashboard.",
+        "The platform includes the DeutscheMobileMate II remote monitoring host, DeutscheNetMate III EXT monitoring host, DeutscheSiteMate V2.0 monitoring host (up to 16 digital inputs, 8 analog inputs, and 24 temperature and humidity sensors), and the Netmate III UPS SNMP network management card, managing from 1 to 10,000+ sites.",
+        "It includes valuable operational features such as email, SMS, mobile push, and voice call alerts, fuel theft protection, predictive maintenance analytics, CCTV integration, and secure access with SNMP v3, HTTPS, SSL, and SSH."
+      ],
+      [
+        {
+          "icon": "assets/icons/7.svg",
+          "name": "Unified Multi-Site Dashboard"
+        },
+        {
+          "icon": "assets/icons/23.svg",
+          "name": "Multi-Protocol Integration"
+        },
+        {
+          "icon": "assets/icons/46.svg",
+          "name": "Multi-Channel Instant Alerts"
+        },
+        {
+          "icon": "assets/icons/5.svg",
+          "name": "Environmental and Power Monitoring"
+        },
+        {
+          "icon": "assets/icons/10.svg",
+          "name": "Secure SNMP v3 HTTPS and SSH"
+        },
+        {
+          "icon": "assets/icons/45.svg",
+          "name": "Historical Event Logging"
+        },
+        {
+          "icon": "assets/icons/29.svg",
+          "name": "Predictive Maintenance Analytics"
+        },
+        {
+          "icon": "assets/icons/47.svg",
+          "name": "Open BMS and DCIM Integration"
+        },
+        {
+          "icon": "assets/icons/42.svg",
+          "name": "UPS and Battery Monitoring"
+        },
+        {
+          "icon": "assets/icons/26.svg",
+          "name": "Fuel Theft and Security Protection"
+        }
+      ],
+      [
+        "assets/images/products/CommandVision/TechSpec-Hosts.png"
+      ],
+      [
+        "assets/images/products/CommandVision/PortGuide.png"
+      ],
+      [
+        {
+          "file": "assets/product-documents/COMMANDVision_EMS_DeutschePower_V1.1.pdf",
+          "type": "Guide",
+          "name": "TECHNICAL SPECIFICATIONS"
+        }
+      ]
+    ],
+    "video": ""
+  },
+    
     {
       "id": "solo-nova-hybrid-inverter",
       "name": "Solo Nova Hybrid Inverter",
@@ -4787,12 +4995,12 @@
       "id": "environmental-sensor",
       "name": "Environmental Sensor",
       "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+        "assets/images/products/SmartSolution/Sensor/1.png",
+        "assets/images/products/SmartSolution/Sensor/2.png",
+        "assets/images/products/SmartSolution/Sensor/3.png",
+        "assets/images/products/SmartSolution/Sensor/4.png",
+        "assets/images/products/SmartSolution/Sensor/5.png",
+        "assets/images/products/SmartSolution/Sensor/6.png"
       ],
       "tabs": [
         [
@@ -4925,12 +5133,12 @@
       "id": "snmp",
       "name": "SNMP",
       "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+        "assets/images/products/SmartSolution/SNMP/1.png",
+        "assets/images/products/SmartSolution/SNMP/2.png",
+        "assets/images/products/SmartSolution/SNMP/3.png",
+        "assets/images/products/SmartSolution/SNMP/4.png",
+        "assets/images/products/SmartSolution/SNMP/5.png",
+        "assets/images/products/SmartSolution/SNMP/6.png"
       ],
       "tabs": [
         [
@@ -4997,12 +5205,12 @@
       "id": "modbus",
       "name": "Modbus",
       "images": [
-        "assets/images/project/project-1.jpg",
-        "assets/images/project/project-2.jpg",
-        "assets/images/project/project-3.jpg",
-        "assets/images/project/project-4.jpg",
-        "assets/images/project/project-5.jpg",
-        "assets/images/project/project-6.jpg"
+        "assets/images/products/SmartSolution/Modbus/1.png",
+        "assets/images/products/SmartSolution/Modbus/2.png",
+        "assets/images/products/SmartSolution/Modbus/3.png",
+        "assets/images/products/SmartSolution/Modbus/4.png",
+        "assets/images/products/SmartSolution/Modbus/5.png",
+        "assets/images/products/SmartSolution/Modbus/6.png"
       ],
       "tabs": [
         [
